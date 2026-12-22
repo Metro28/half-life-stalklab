@@ -1,0 +1,4 @@
+CSG: -high -wadinclude waifus.wad -cliptype precise -chart -estimate -verbose
+BSP: -high -chart -estimate -verbose -maxnodesize 1024
+VIS: -high -full -chart -estimate -verbose
+LIGHT: -high -extra -chart -estimate -verbose -lights stalklab -dscale 1 -compress 0 -rgbcompress 0 -notexscale -texlightgap 15.0 -chop 32 -texchop 8 -limiter -1

@@ -1,0 +1,1020 @@
+Node Graph Report for map:  stalklab1.bsp
+36 Total Nodes
+
+Node#            0
+Location      -1888,-128,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#            1
+Location      -1760,-256,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#            2
+Location      -992, 256,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#            3
+Location      -736, 256,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#            4
+Location      -992, 768,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#            5
+Location      -736, 768,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#            6
+Location      -1360, 792,-297
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#            7
+Location      -1360,1296,-297
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#            8
+Location      -1392, 224,-297
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#            9
+Location      -2096, 224,-297
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           10
+Location      -704,-256,-181
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           11
+Location      -704,   0,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           12
+Location      -864,1216,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           13
+Location      -864,1472,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           14
+Location      -2752, 224,-297
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           15
+Location      -1248,-128,-184
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           16
+Location      -384, 512,-177
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           17
+Location      -384, 256,-177
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           18
+Location      -384,-128,-186
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           19
+Location      -352, 128,-186
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           20
+Location       -96, 128,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           21
+Location       -96, 544,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           22
+Location      -416, 640,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           23
+Location      -384,1120,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           24
+Location       496,1184,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           25
+Location       640,1184,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           26
+Location       576, 992,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           27
+Location      1008,1120,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           28
+Location      1024,-192,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           29
+Location      -2112,   0,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           30
+Location      -2112,-240,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           31
+Location      -2592,-240,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           32
+Location      -2592,   0,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           33
+Location      -1544,  96,-185
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           34
+Location      -1219,1061,-192
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           35
+Location      -1218, 422,-192
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+
+
+----------------------------------------------------------------------------
+LinkVisibleNodes - Initial Connections
+----------------------------------------------------------------------------
+Node #   0:
+
+   1
+   3
+   4
+  10
+  11
+  15
+  18  Entity on connection: func_door, name: out_door  Model: *52
+  28  Entity on connection: func_door, name: out_door  Model: *52
+  29  Entity on connection: func_door, name: out_dr1  Model: *2
+  30  Entity on connection: func_door, name: out_dr1  Model: *2
+  31  Entity on connection: func_door, name: out_dr1  Model: *2
+  32  Entity on connection: func_door, name: out_dr1  Model: *2
+  33
+  35
+----------------------------------------------------------------------------
+Node #   1:
+
+   0
+   3
+  10
+  11
+  12
+  15
+  18  Entity on connection: func_door, name: out_door  Model: *52
+  29  Entity on connection: func_door, name: out_dr1  Model: *2
+  32  Entity on connection: func_door, name: out_dr1  Model: *2
+  33
+----------------------------------------------------------------------------
+Node #   2:
+
+   3
+   4
+   5
+  10
+  11
+  12
+  13
+  15
+  18  Entity on connection: func_door, name: out_door  Model: *52
+  34
+  35
+----------------------------------------------------------------------------
+Node #   3:
+
+   0
+   1
+   2
+   4
+   5
+  10
+  11
+  12
+  13
+  15
+  34
+  35
+----------------------------------------------------------------------------
+Node #   4:
+
+   0
+   2
+   3
+   5
+  10
+  11
+  12
+  13
+  15
+  16  Entity on connection: func_door, name: out_office_door  Model: *75
+  33
+  34
+  35
+----------------------------------------------------------------------------
+Node #   5:
+
+   2
+   3
+   4
+  10
+  11
+  12
+  13
+  15
+  30  Entity on connection: func_door, name: out_dr1  Model: *2
+  34
+  35
+----------------------------------------------------------------------------
+Node #   6:
+
+   8
+----------------------------------------------------------------------------
+Node #   7:
+
+----------------------------------------------------------------------------
+Node #   8:
+
+   6
+   9
+  14
+----------------------------------------------------------------------------
+Node #   9:
+
+   8
+  14
+----------------------------------------------------------------------------
+Node #  10:
+
+   0
+   1
+   2
+   3
+   4
+   5
+  11
+  12
+  13
+  15
+  18  Entity on connection: func_door, name: out_door  Model: *52
+  20  Entity on connection: func_door, name: out_door  Model: *52
+  32  Entity on connection: func_door, name: out_dr1  Model: *2
+  34
+  35
+----------------------------------------------------------------------------
+Node #  11:
+
+   0
+   1
+   2
+   3
+   4
+   5
+  10
+  12
+  13
+  15
+  18  Entity on connection: func_door, name: out_door  Model: *52
+  28  Entity on connection: func_door, name: out_door  Model: *52
+  31  Entity on connection: func_door, name: out_dr1  Model: *2
+  34
+  35
+----------------------------------------------------------------------------
+Node #  12:
+
+   1
+   2
+   3
+   4
+   5
+  10
+  11
+  13
+  15
+  33
+  34
+  35
+----------------------------------------------------------------------------
+Node #  13:
+
+   2
+   3
+   4
+   5
+  10
+  11
+  12
+  15
+  33
+  35
+----------------------------------------------------------------------------
+Node #  14:
+
+   8
+   9
+----------------------------------------------------------------------------
+Node #  15:
+
+   0
+   1
+   2
+   3
+   4
+   5
+  10
+  11
+  12
+  13
+  18  Entity on connection: func_door, name: out_door  Model: *52
+  28  Entity on connection: func_door, name: out_door  Model: *52
+  31  Entity on connection: func_door, name: out_dr1  Model: *2
+  32  Entity on connection: func_door, name: out_dr1  Model: *2
+  33
+----------------------------------------------------------------------------
+Node #  16:
+
+   4  Entity on connection: func_door, name: out_office_door  Model: *75
+  17
+  21  Entity on connection: func_door_rotating, name: labdoor_2  Model: *38
+----------------------------------------------------------------------------
+Node #  17:
+
+  16
+----------------------------------------------------------------------------
+Node #  18:
+
+   0  Entity on connection: func_door, name: out_door  Model: *52
+   1  Entity on connection: func_door, name: out_door  Model: *52
+   2  Entity on connection: func_door, name: out_door  Model: *52
+  10  Entity on connection: func_door, name: out_door  Model: *52
+  11  Entity on connection: func_door, name: out_door  Model: *52
+  15  Entity on connection: func_door, name: out_door  Model: *52
+  19
+  20
+  27
+  28
+  35  Entity on connection: func_door, name: out_door  Model: *52
+----------------------------------------------------------------------------
+Node #  19:
+
+  18
+  20
+  28
+----------------------------------------------------------------------------
+Node #  20:
+
+  10  Entity on connection: func_door, name: out_door  Model: *52
+  18
+  19
+  21
+  24
+  27
+  28
+----------------------------------------------------------------------------
+Node #  21:
+
+  16  Entity on connection: func_door_rotating, name: labdoor_2  Model: *38
+  20
+  23
+  24
+  28
+----------------------------------------------------------------------------
+Node #  22:
+
+  23
+----------------------------------------------------------------------------
+Node #  23:
+
+  21
+  22
+  26
+  28
+----------------------------------------------------------------------------
+Node #  24:
+
+  20
+  21
+  25
+----------------------------------------------------------------------------
+Node #  25:
+
+  24
+  26
+  27
+----------------------------------------------------------------------------
+Node #  26:
+
+  23
+  25
+  27
+  28
+----------------------------------------------------------------------------
+Node #  27:
+
+  18
+  20
+  25
+  26
+  28
+----------------------------------------------------------------------------
+Node #  28:
+
+   0  Entity on connection: func_door, name: out_door  Model: *52
+  11  Entity on connection: func_door, name: out_door  Model: *52
+  15  Entity on connection: func_door, name: out_door  Model: *52
+  18
+  19
+  20
+  21
+  23
+  26
+  27
+----------------------------------------------------------------------------
+Node #  29:
+
+   0  Entity on connection: func_door, name: out_dr1  Model: *2
+   1  Entity on connection: func_door, name: out_dr1  Model: *2
+  30
+  31  Entity on connection: func_train, name: truck  Model: *42
+  32
+----------------------------------------------------------------------------
+Node #  30:
+
+   0  Entity on connection: func_door, name: out_dr1  Model: *2
+   5  Entity on connection: func_door, name: out_dr1  Model: *2
+  29
+  31
+  32  Entity on connection: func_train, name: truck  Model: *42
+  33  Entity on connection: func_door, name: out_dr1  Model: *2
+  35  Entity on connection: func_door, name: out_dr1  Model: *2
+----------------------------------------------------------------------------
+Node #  31:
+
+   0  Entity on connection: func_door, name: out_dr1  Model: *2
+  11  Entity on connection: func_door, name: out_dr1  Model: *2
+  15  Entity on connection: func_door, name: out_dr1  Model: *2
+  29  Entity on connection: func_train, name: truck  Model: *42
+  30
+  32
+  33  Entity on connection: func_door, name: out_dr1  Model: *2
+----------------------------------------------------------------------------
+Node #  32:
+
+   0  Entity on connection: func_door, name: out_dr1  Model: *2
+   1  Entity on connection: func_door, name: out_dr1  Model: *2
+  10  Entity on connection: func_door, name: out_dr1  Model: *2
+  15  Entity on connection: func_door, name: out_dr1  Model: *2
+  29
+  30  Entity on connection: func_train, name: truck  Model: *42
+  31
+----------------------------------------------------------------------------
+Node #  33:
+
+   0
+   1
+   4
+  12
+  13
+  15
+  30  Entity on connection: func_door, name: out_dr1  Model: *2
+  31  Entity on connection: func_door, name: out_dr1  Model: *2
+----------------------------------------------------------------------------
+Node #  34:
+
+   2
+   3
+   4
+   5
+  10
+  11
+  12
+  35
+----------------------------------------------------------------------------
+Node #  35:
+
+   0
+   2
+   3
+   4
+   5
+  10
+  11
+  12
+  13
+  18  Entity on connection: func_door, name: out_door  Model: *52
+  30  Entity on connection: func_door, name: out_dr1  Model: *2
+  34
+----------------------------------------------------------------------------
+
+ 260 Total Initial Connections -   15 Maximum connections for a single node.
+----------------------------------------------------------------------------
+
+
+----------------------------------------------------------------------------
+Walk Rejection:
+-------------------------------------------------------------------------------
+Node    0:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node   3 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  35 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node   4 - Unreachable by Any Hull
+NODE_LARGE_HULL step 0.000000
+NODE_SMALL_HULL step 0.000000
+Rejected Node  29 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  30 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node    1:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node   3 - Unreachable by Any Hull
+NODE_LARGE_HULL step 0.000000
+NODE_SMALL_HULL step 0.000000
+Rejected Node  12 - Unreachable by Any Hull
+NODE_LARGE_HULL step 0.000000
+NODE_SMALL_HULL step 0.000000
+Rejected Node  29 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node    2:
+
+NODE_LARGE_HULL step 0.000000
+-------------------------------------------------------------------------------
+Node    3:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node   0 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node   1 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node    4:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node   0 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  16 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  33 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node    5:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node  30 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node    6:
+
+-------------------------------------------------------------------------------
+Node    7:
+
+-------------------------------------------------------------------------------
+Node    8:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node  14 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node    9:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node  14 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node   10:
+
+NODE_LARGE_HULL step 0.000000
+NODE_LARGE_HULL step 0.000000
+NODE_LARGE_HULL step 0.000000
+-------------------------------------------------------------------------------
+Node   11:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node  28 - Unreachable by Any Hull
+NODE_LARGE_HULL step 0.000000
+-------------------------------------------------------------------------------
+Node   12:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node   1 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  33 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node   13:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node  33 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node   14:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node   8 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node   9 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node   15:
+
+NODE_LARGE_HULL step 0.000000
+NODE_LARGE_HULL step 0.000000
+NODE_SMALL_HULL step 0.000000
+Rejected Node  32 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  33 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node   16:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node   4 - Unreachable by Any Hull
+NODE_LARGE_HULL step 0.000000
+-------------------------------------------------------------------------------
+Node   17:
+
+-------------------------------------------------------------------------------
+Node   18:
+
+NODE_LARGE_HULL step 0.000000
+NODE_LARGE_HULL step 0.000000
+NODE_LARGE_HULL step 0.000000
+NODE_LARGE_HULL step 0.000000
+-------------------------------------------------------------------------------
+Node   19:
+
+-------------------------------------------------------------------------------
+Node   20:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node  24 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node   21:
+
+NODE_LARGE_HULL step 0.000000
+NODE_SMALL_HULL step 0.000000
+Rejected Node  23 - Unreachable by Any Hull
+NODE_LARGE_HULL step 0.000000
+-------------------------------------------------------------------------------
+Node   22:
+
+NODE_LARGE_HULL step 0.000000
+-------------------------------------------------------------------------------
+Node   23:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node  21 - Unreachable by Any Hull
+NODE_LARGE_HULL step 0.000000
+NODE_LARGE_HULL step 0.000000
+NODE_SMALL_HULL step 0.000000
+Rejected Node  26 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node   24:
+
+NODE_LARGE_HULL step 0.000000
+NODE_LARGE_HULL step 0.000000
+NODE_SMALL_HULL step 0.000000
+Rejected Node  25 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node   25:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node  24 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  27 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  26 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node   26:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node  23 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  28 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  27 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  25 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node   27:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node  25 - Unreachable by Any Hull
+NODE_LARGE_HULL step 0.000000
+NODE_SMALL_HULL step 0.000000
+Rejected Node  26 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node   28:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node  11 - Unreachable by Any Hull
+NODE_LARGE_HULL step 0.000000
+NODE_SMALL_HULL step 0.000000
+Rejected Node  26 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node   29:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node   0 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node   1 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node   30:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node   0 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  35 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  33 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node   5 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node   31:
+
+NODE_HUMAN_HULL step 0.000000
+NODE_LARGE_HULL step 0.000000
+NODE_LARGE_HULL step 0.000000
+-------------------------------------------------------------------------------
+Node   32:
+
+NODE_LARGE_HULL step 0.000000
+NODE_LARGE_HULL step 0.000000
+NODE_LARGE_HULL step 0.000000
+NODE_LARGE_HULL step 0.000000
+-------------------------------------------------------------------------------
+Node   33:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node   4 - Unreachable by Any Hull
+NODE_LARGE_HULL step 0.000000
+NODE_SMALL_HULL step 0.000000
+Rejected Node  12 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  30 - Unreachable by Any Hull
+NODE_LARGE_HULL step 0.000000
+NODE_SMALL_HULL step 0.000000
+Rejected Node  13 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+Node   34:
+
+-------------------------------------------------------------------------------
+Node   35:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node   0 - Unreachable by Any Hull
+NODE_LARGE_HULL step 0.000000
+NODE_SMALL_HULL step 0.000000
+Rejected Node  30 - Unreachable by Any Hull
+-------------------------------------------------------------------------------
+
+
+----------------------------------------------------------------------------
+InLine Rejection:
+----------------------------------------------------------------------------
+Node   0:
+REJECTED NODE  18 through Node  15, Dot = 1.000000
+REJECTED NODE  28 through Node  15, Dot = 0.999759
+----------------------------------------------------------------------------
+
+Node   1:
+REJECTED NODE  11 through Node  15, Dot = 0.999975
+----------------------------------------------------------------------------
+
+Node   2:
+REJECTED NODE  13 through Node  12, Dot = 0.999617
+----------------------------------------------------------------------------
+
+Node   3:
+REJECTED NODE  10 through Node  11, Dot = 0.998083
+REJECTED NODE  13 through Node  12, Dot = 0.999617
+----------------------------------------------------------------------------
+
+Node   4:
+----------------------------------------------------------------------------
+
+Node   5:
+REJECTED NODE  10 through Node   3, Dot = 0.999512
+REJECTED NODE  11 through Node   3, Dot = 0.999133
+REJECTED NODE  15 through Node   2, Dot = 0.998460
+----------------------------------------------------------------------------
+
+Node   6:
+----------------------------------------------------------------------------
+
+Node   7:
+----------------------------------------------------------------------------
+
+Node   8:
+----------------------------------------------------------------------------
+
+Node   9:
+----------------------------------------------------------------------------
+
+Node  10:
+REJECTED NODE   3 through Node  11, Dot = 0.998053
+REJECTED NODE   5 through Node  11, Dot = 0.999512
+REJECTED NODE  13 through Node  12, Dot = 0.999873
+REJECTED NODE  32 through Node   0, Dot = 0.999633
+----------------------------------------------------------------------------
+
+Node  11:
+REJECTED NODE   1 through Node  15, Dot = 0.999977
+REJECTED NODE  12 through Node   3, Dot = 0.999979
+REJECTED NODE  31 through Node   0, Dot = 0.999824
+REJECTED NODE  35 through Node   2, Dot = 0.999231
+REJECTED NODE  13 through Node   3, Dot = 0.999871
+----------------------------------------------------------------------------
+
+Node  12:
+REJECTED NODE  10 through Node   3, Dot = 0.999705
+REJECTED NODE  11 through Node   3, Dot = 0.999998
+REJECTED NODE  15 through Node   4, Dot = 1.000000
+----------------------------------------------------------------------------
+
+Node  13:
+REJECTED NODE  10 through Node   3, Dot = 0.999921
+REJECTED NODE  11 through Node   3, Dot = 0.999994
+REJECTED NODE  15 through Node   4, Dot = 0.998450
+----------------------------------------------------------------------------
+
+Node  14:
+----------------------------------------------------------------------------
+
+Node  15:
+REJECTED NODE  12 through Node   4, Dot = 1.000000
+REJECTED NODE  13 through Node   4, Dot = 0.999086
+REJECTED NODE  28 through Node  18, Dot = 0.999604
+----------------------------------------------------------------------------
+
+Node  16:
+----------------------------------------------------------------------------
+
+Node  17:
+----------------------------------------------------------------------------
+
+Node  18:
+REJECTED NODE   0 through Node  15, Dot = 1.000000
+REJECTED NODE  35 through Node   2, Dot = 0.999806
+REJECTED NODE  27 through Node  20, Dot = 0.999991
+----------------------------------------------------------------------------
+
+Node  19:
+----------------------------------------------------------------------------
+
+Node  20:
+----------------------------------------------------------------------------
+
+Node  21:
+----------------------------------------------------------------------------
+
+Node  22:
+----------------------------------------------------------------------------
+
+Node  23:
+----------------------------------------------------------------------------
+
+Node  24:
+----------------------------------------------------------------------------
+
+Node  25:
+----------------------------------------------------------------------------
+
+Node  26:
+----------------------------------------------------------------------------
+
+Node  27:
+REJECTED NODE  18 through Node  20, Dot = 0.999999
+----------------------------------------------------------------------------
+
+Node  28:
+REJECTED NODE   0 through Node  15, Dot = 0.999981
+REJECTED NODE  15 through Node  18, Dot = 0.999851
+REJECTED NODE  19 through Node  20, Dot = 0.998760
+----------------------------------------------------------------------------
+
+Node  29:
+----------------------------------------------------------------------------
+
+Node  30:
+----------------------------------------------------------------------------
+
+Node  31:
+REJECTED NODE  11 through Node   0, Dot = 0.999509
+----------------------------------------------------------------------------
+
+Node  32:
+REJECTED NODE  10 through Node   0, Dot = 0.998984
+----------------------------------------------------------------------------
+
+Node  33:
+----------------------------------------------------------------------------
+
+Node  34:
+----------------------------------------------------------------------------
+
+Node  35:
+REJECTED NODE  11 through Node   2, Dot = 0.998547
+REJECTED NODE  18 through Node   2, Dot = 0.998725
+----------------------------------------------------------------------------
+
+
+
+-------------------------------------------------------------------------------
+Link Pairings:
+WARNING: Node   6 does not connect back to Node   2
+WARNING: Node   6 does not connect back to Node   3
+WARNING: Node  12 does not connect back to Node   4
+WARNING: Node  11 does not connect back to Node   5
+WARNING: Node  11 does not connect back to Node   6
+WARNING: Node  15 does not connect back to Node  16
+WARNING: Node   9 does not connect back to Node  16
+WARNING: Node  24 does not connect back to Node  25
+WARNING: Node  20 does not connect back to Node  27
+-------------------------------------------------------------------------------
+
+
+-------------------------------------------------------------------------------
+Total Number of Connections in Pool: 169
+-------------------------------------------------------------------------------
+Connection Pool: 4056 bytes
+-------------------------------------------------------------------------------

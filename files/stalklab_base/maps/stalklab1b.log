@@ -1,0 +1,1529 @@
+hlcsg v3.4 VL34 64-bit (Aug 17 2015)
+Zoner's Half-Life Compilation Tools -- Custom Build
+Based on code modifications by Sean 'Zoner' Cavanaugh
+Based on Valve's version, modified with permission.
+Submit detailed bug reports to (vluzacn@163.com)
+-----  BEGIN  hlcsg -----
+Command line: "D:\Program Files\Valve\Vluzacn's ZHLT v34\tools\hlcsg_x64.exe" -high -wadinclude waifus.wad -cliptype precise -chart -estimate -verbose D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b 
+Arguments: -high -wadinclude waifus.wad -cliptype precise -chart -estimate -verbose D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b -wadautodetect 
+Entering D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b.map
+Load map:D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b.map
+  883 brushes
+    0 map entities 
+  105 engine entities
+
+Current hlcsg Settings
+Name                 |  Setting  |  Default
+---------------------|-----------|-------------------------
+threads               [       8 ] [  Varies ]
+verbose               [      on ] [     off ]
+log                   [      on ] [      on ]
+reset logfile         [      on ] [      on ]
+developer             [       0 ] [       0 ]
+chart                 [      on ] [     off ]
+estimate              [      on ] [     off ]
+max texture memory    [ 33554432 ] [ 33554432 ]
+max lighting memory   [ 50331648 ] [ 50331648 ]
+priority              [    High ] [  Normal ]
+
+noclip                [     off ] [     off ]
+null texture stripping[      on ] [      on ]
+clipnode economy mode [     off ] [     off ]
+clip hull type        [ precise ] [  simple ]
+onlyents              [     off ] [     off ]
+wadtextures           [      on ] [      on ]
+skyclip               [      on ] [      on ]
+hullfile              [    None ] [    None ]
+wad configuration file[    None ] [    None ]
+wad.cfg group name    [    None ] [    None ]
+nullfile              [    None ] [    None ]
+nullify trigger       [      on ] [      on ]
+min surface area      [   0.000 ] [   0.000 ]
+brush union threshold [   0.000 ] [   0.000 ]
+map scaling           [    None ] [    None ]
+light name optimize   [      on ] [      on ]
+convert game_text     [      on ] [      on ]
+
+Using mapfile wad configuration
+Wadfiles not in use by the map will be excluded
+Wadinclude list :
+[zhlt.wad]
+[waifus.wad]
+
+CreateBrush:
+ (0.13 seconds)
+World bounds: (-688 -872 -32) to (673 784 208)
+10622 map planes
+CSGBrush:
+ (0.20 seconds)
+ 8410 csg faces
+ 3468 used faces
+    0 tiny faces
+    0 tiny clips
+
+added 36 additional animating textures.
+TEX_InitFromWad & AddAnimatingTextures elapsed time = 0ms
+FindTextures elapsed time = 0ms
+Including Wadfile: /SteamLibrary/steamapps/common/Half-Life/stalklab/waifus.wad
+ - Contains 2 used textures, 1.22 percent of map (138 textures in wad)
+Including Wadfile: /Program Files/Valve/Vluzacn's ZHLT v34/tools/zhlt.wad
+ - Contains 1 used texture, 0.61 percent of map (19 textures in wad)
+Using Wadfile: /SteamLibrary/steamapps/common/Half-Life/valve/halflife.wad
+ - Contains 161 used textures, 98.17 percent of map (3116 textures in wad)
+
+Wad files required to run the map: "halflife.wad;"
+qsort(miptex) elapsed time = 0ms
+Texture usage is at 1.39 mb (of 32.00 mb MAX)
+LoadLump() elapsed time = 0ms
+
+Object names  Objects/Maxobjs  Memory / Maxmem  Fullness
+------------  ---------------  ---------------  --------
+models              0/512            0/32768    ( 0.0%)
+planes          10622/32768     212440/655360   (32.4%)
+vertexes            0/65535          0/786420   ( 0.0%)
+nodes               0/32767          0/786408   ( 0.0%)
+texinfos         1618/32767      64720/1310680  ( 4.9%)
+faces               0/65535          0/1310700  ( 0.0%)
+* worldfaces        0/32768          0/0        ( 0.0%)
+clipnodes           0/32767          0/262136   ( 0.0%)
+leaves              0/32760          0/917280   ( 0.0%)
+* worldleaves       0/8192           0/0        ( 0.0%)
+marksurfaces        0/65535          0/131070   ( 0.0%)
+surfedges           0/512000         0/2048000  ( 0.0%)
+edges               0/256000         0/1024000  ( 0.0%)
+texdata          [variable]     183956/33554432 ( 0.5%)
+lightdata        [variable]          0/50331648 ( 0.0%)
+visdata          [variable]          0/8388608  ( 0.0%)
+entdata          [variable]      17842/2097152  ( 0.9%)
+* AllocBlock        0/64             0/0        ( 0.0%)
+164 textures referenced
+=== Total BSP file data space used: 478958 bytes ===
+Wad files required to run the map: "halflife.wad;"
+0.54 seconds elapsed
+
+-----   END   hlcsg -----
+
+
+
+hlbsp v3.4 VL34 64-bit (Aug 17 2015)
+Zoner's Half-Life Compilation Tools -- Custom Build
+Based on code modifications by Sean 'Zoner' Cavanaugh
+Based on Valve's version, modified with permission.
+Submit detailed bug reports to (vluzacn@163.com)
+-----  BEGIN  hlbsp -----
+Command line: "D:\Program Files\Valve\Vluzacn's ZHLT v34\tools\hlbsp_x64.exe" -high -chart -estimate -verbose -maxnodesize 1024 D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b 
+Arguments: -high -chart -estimate -verbose -maxnodesize 1024 D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b 
+
+Current hlbsp Settings
+Name               |  Setting  |  Default
+-------------------|-----------|-------------------------
+threads             [       8 ] [  Varies ]
+verbose             [      on ] [     off ]
+log                 [      on ] [      on ]
+developer           [       0 ] [       0 ]
+chart               [      on ] [     off ]
+estimate            [      on ] [     off ]
+max texture memory  [ 33554432 ] [ 33554432 ]
+priority            [    High ] [  Normal ]
+
+noclip              [     off ] [     off ]
+nofill              [     off ] [     off ]
+noinsidefill        [     off ] [     off ]
+noopt               [     off ] [     off ]
+no clipnode merging [     off ] [     off ]
+null tex. stripping [      on ] [      on ]
+notjunc             [     off ] [     off ]
+nobrink             [     off ] [     off ]
+subdivide size      [     240 ] [     240 ] (Min 64) (Max 512)
+max node size       [    1024 ] [    1024 ] (Min 64) (Max 65536)
+remove hull 2       [     off ] [     off ]
+
+
+ReadSurfs (line 382): skipping a surfaceReadSurfs (line 387): skipping a surfaceReadSurfs (line 472): skipping a surfaceReadSurfs (line 502): skipping a surface---- MergeAll ----
+4828 mergefaces
+SolidBSP [hull 0] 500...1000...1300 (0.14 seconds)
+----- FillOutside ----
+    0 outleafs
+  625 freed faces
+  493 keep faces
+    3 falsenodes
+BSP generation successful, writing portal file 'D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b.prt'
+---- tjunc ----
+2806 world edges  8777 edge points
+1627 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+2278 mergefaces
+SolidBSP [hull 1] 500...766 (0.06 seconds)
+----- FillOutside ----
+  326 outleafs
+  457 freed faces
+  450 keep faces
+    2 falsenodes
+---- MergeAll ----
+1860 mergefaces
+SolidBSP [hull 2] 500...606 (0.05 seconds)
+----- FillOutside ----
+  296 outleafs
+  416 freed faces
+  354 keep faces
+    2 falsenodes
+---- MergeAll ----
+2292 mergefaces
+SolidBSP [hull 3] 500...755 (0.06 seconds)
+----- FillOutside ----
+  318 outleafs
+  447 freed faces
+  456 keep faces
+    2 falsenodes
+---- MergeAll ----
+36 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+38 world edges  82 edge points
+3 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+78 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+68 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+78 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+36 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+38 world edges  82 edge points
+3 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+78 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+68 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+78 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+364 mergefaces
+----- SolidBSP -----
+Warning: Ambiguous leafnode content ( EMPTY and SOLID ) at (291,-528,93)-(315,-516,100) in hull 0 of model 3 (entity: classname "func_wall", origin "", targetname "")
+---- tjunc ----
+236 world edges  712 edge points
+151 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+146 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+144 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+146 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+68 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+50 world edges  136 edge points
+28 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+44 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+44 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+44 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+214 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+136 world edges  417 edge points
+66 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+74 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+60 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+74 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+220 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+195 world edges  473 edge points
+63 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+158 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+158 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+158 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+220 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+197 world edges  476 edge points
+63 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+220 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+195 world edges  473 edge points
+63 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+92 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+72 world edges  184 edge points
+40 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+26 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+27 world edges  58 edge points
+2 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+20 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+20 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+20 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+220 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+197 world edges  476 edge points
+63 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+150 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+150 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+150 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+112 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+102 world edges  258 edge points
+44 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+68 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+68 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+68 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+136 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+118 world edges  310 edge points
+52 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+104 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+104 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+220 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+195 world edges  473 edge points
+63 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+16 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+16 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+16 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+28 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+26 world edges  66 edge points
+4 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+ReadSurfs (line 1): skipping a surfaceReadSurfs (line 6): skipping a surfaceReadSurfs (line 21): skipping a surfaceReadSurfs (line 26): skipping a surface---- MergeAll ----
+44 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+46 world edges  94 edge points
+4 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+24 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+14 world edges  34 edge points
+4 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+72 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+62 world edges  144 edge points
+20 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+76 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+76 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+76 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+52 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+56 world edges  112 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+68 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+68 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+68 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+34 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+27 world edges  66 edge points
+9 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+64 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+64 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+64 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+--- FinishBSPFile ---
+Reduced 3305 clipnodes to 3065
+Reduced 1618 texinfos to 1304
+Reduced 164 texdatas to 160 (183956 bytes to 182668)
+Reduced 10622 planes to 2395
+FixBrinks:
+Increased 3065 clipnodes to 3117.
+
+Object names  Objects/Maxobjs  Memory / Maxmem  Fullness
+------------  ---------------  ---------------  --------
+models             37/512         2368/32768    ( 7.2%)
+planes           2395/32768      47900/655360   ( 7.3%)
+vertexes         4964/65535      59568/786420   ( 7.6%)
+nodes            2044/32767      49056/786408   ( 6.2%)
+texinfos         1304/32767      52160/1310680  ( 4.0%)
+faces            3257/65535      65140/1310700  ( 5.0%)
+* worldfaces     2015/32768          0/0        ( 6.1%)
+clipnodes        3117/32767      24936/262136   ( 9.5%)
+leaves           1367/32760      38276/917280   ( 4.2%)
+* worldleaves     647/8192           0/0        ( 7.9%)
+marksurfaces     4263/65535       8526/131070   ( 6.5%)
+surfedges       15534/512000     62136/2048000  ( 3.0%)
+edges            8254/256000     33016/1024000  ( 3.2%)
+texdata          [variable]     182668/33554432 ( 0.5%)
+lightdata        [variable]          0/50331648 ( 0.0%)
+visdata          [variable]          0/8388608  ( 0.0%)
+entdata          [variable]      17842/2097152  ( 0.9%)
+* AllocBlock        4/64             0/0        ( 6.3%)
+160 textures referenced
+=== Total BSP file data space used: 643592 bytes ===
+Wad files required to run the map: "halflife.wad;"
+1.04 seconds elapsed
+
+-----   END   hlbsp -----
+
+
+
+hlvis v3.4 VL34 64-bit (Aug 17 2015)
+Zoner's Half-Life Compilation Tools -- Custom Build
+Based on code modifications by Sean 'Zoner' Cavanaugh
+Based on Valve's version, modified with permission.
+Submit detailed bug reports to (vluzacn@163.com)
+-----  BEGIN  hlvis -----
+Command line: "D:\Program Files\Valve\Vluzacn's ZHLT v34\tools\hlvis_x64.exe" -high -full -chart -estimate -verbose D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b 
+Arguments: -high -full -chart -estimate -verbose D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b 
+  63 portalleafs
+ 114 numportals
+
+-= Current hlvis Settings =-
+Name               |  Setting  |  Default
+-------------------|-----------|-------------------------
+threads             [       8 ] [  Varies ]
+verbose             [      on ] [     off ]
+log                 [      on ] [      on ]
+developer           [       0 ] [       0 ]
+chart               [      on ] [     off ]
+estimate            [      on ] [     off ]
+max texture memory  [ 33554432 ] [ 33554432 ]
+max vis distance    [       0 ] [       0 ]
+priority            [    High ] [  Normal ]
+
+fast vis            [     off ] [     off ]
+full vis            [      on ] [     off ]
+
+
+BasePortalVis:
+portal:   0  nummightsee:  56 
+portal:   1  nummightsee:   1 
+portal:   2  nummightsee:  16 
+portal:   3  nummightsee:  24 
+portal:   4  nummightsee:  16 
+portal:   5  nummightsee:  24 
+portal:   6  nummightsee:  55 
+portal:   7  nummightsee:   5 
+portal:   8  nummightsee:  51 
+portal:   9  nummightsee:   1 
+portal:  10  nummightsee:  15 
+portal:  11  nummightsee:  20 
+portal:  12  nummightsee:  47 
+portal:  13  nummightsee:   6 
+portal:  14  nummightsee:  46 
+portal:  15  nummightsee:   7 
+portal:  16  nummightsee:  37 
+portal:  17  nummightsee:  24 
+portal:  18  nummightsee:  20 
+portal:  19  nummightsee:  18 
+portal:  20  nummightsee:  19 
+portal:  21  nummightsee:  19 
+portal:  22  nummightsee:  16 
+portal:  23  nummightsee:  24 
+portal:  24  nummightsee:  16 
+portal:  25  nummightsee:  24 
+portal:  26  nummightsee:  16 
+portal:  27  nummightsee:  24 
+portal:  28  nummightsee:  36 
+portal:  29  nummightsee:  25 
+portal:  30  nummightsee:  57 
+portal:  31  nummightsee:   1 
+portal:  32  nummightsee:  34 
+portal:  33  nummightsee:  28 
+portal:  34  nummightsee:  56 
+portal:  35  nummightsee:   4 
+portal:  36  nummightsee:  34 
+portal:  37  nummightsee:  28 
+portal:  38  nummightsee:  53 
+portal:  39  nummightsee:   7 
+portal:  40  nummightsee:  29 
+portal:  41  nummightsee:  31 
+portal:  42  nummightsee:  53 
+portal:  43  nummightsee:   7 
+portal:  44  nummightsee:  29 
+portal:  45  nummightsee:  32 
+portal:  46  nummightsee:  25 
+portal:  47  nummightsee:  16 
+portal:  48  nummightsee:  25 
+portal:  49  nummightsee:  16 
+portal:  50  nummightsee:  22 
+portal:  51  nummightsee:  18 
+portal:  52  nummightsee:  33 
+portal:  53  nummightsee:  14 
+portal:  54  nummightsee:  33 
+portal:  55  nummightsee:  14 
+portal:  56  nummightsee:  29 
+portal:  57  nummightsee:  17 
+portal:  58  nummightsee:  18 
+portal:  59  nummightsee:  22 
+portal:  60  nummightsee:  18 
+portal:  61  nummightsee:  22 
+portal:  62  nummightsee:   6 
+portal:  63  nummightsee:  47 
+portal:  64  nummightsee:   1 
+portal:  65  nummightsee:  33 
+portal:  66  nummightsee:   8 
+portal:  67  nummightsee:  48 
+portal:  68  nummightsee:   3 
+portal:  69  nummightsee:  52 
+portal:  70  nummightsee:   3 
+portal:  71  nummightsee:  51 
+portal:  72  nummightsee:   5 
+portal:  73  nummightsee:  31 
+portal:  74  nummightsee:   6 
+portal:  75  nummightsee:  46 
+portal:  76  nummightsee:   1 
+portal:  77  nummightsee:  55 
+portal:  78  nummightsee:   3 
+portal:  79  nummightsee:  52 
+portal:  80  nummightsee:   1 
+portal:  81  nummightsee:  30 
+portal:  82  nummightsee:  17 
+portal:  83  nummightsee:  22 
+portal:  84  nummightsee:  53 
+portal:  85  nummightsee:   1 
+portal:  86  nummightsee:   1 
+portal:  87  nummightsee:  54 
+portal:  88  nummightsee:   8 
+portal:  89  nummightsee:  28 
+portal:  90  nummightsee:  10 
+portal:  91  nummightsee:  30 
+portal:  92  nummightsee:  42 
+portal:  93  nummightsee:  21 
+portal:  94  nummightsee:  42 
+portal:  95  nummightsee:  21 
+portal:  96  nummightsee:  42 
+portal:  97  nummightsee:  21 
+portal:  98  nummightsee:  42 
+portal:  99  nummightsee:  21 
+portal: 100  nummightsee:  16 
+portal: 101  nummightsee:  25 
+portal: 102  nummightsee:  16 
+portal: 103  nummightsee:  25 
+portal: 104  nummightsee:   3 
+portal: 105  nummightsee:  29 
+portal: 106  nummightsee:  14 
+portal: 107  nummightsee:  23 
+portal: 108  nummightsee:  14 
+portal: 109  nummightsee:  27 
+portal: 110  nummightsee:  40 
+portal: 111  nummightsee:  25 
+portal: 112  nummightsee:  14 
+portal: 113  nummightsee:  27 
+portal: 114  nummightsee:  12 
+portal: 115  nummightsee:  29 
+portal: 116  nummightsee:  40 
+portal: 117  nummightsee:  25 
+portal: 118  nummightsee:  12 
+portal: 119  nummightsee:  29 
+portal: 120  nummightsee:  10 
+portal: 121  nummightsee:  30 
+portal: 122  nummightsee:   5 
+portal: 123  nummightsee:  35 
+portal: 124  nummightsee:   2 
+portal: 125  nummightsee:  31 
+portal: 126  nummightsee:  13 
+portal: 127  nummightsee:  31 
+portal: 128  nummightsee:  13 
+portal: 129  nummightsee:  31 
+portal: 130  nummightsee:   6 
+portal: 131  nummightsee:  31 
+portal: 132  nummightsee:   1 
+portal: 133  nummightsee:  36 
+portal: 134  nummightsee:   4 
+portal: 135  nummightsee:  32 
+portal: 136  nummightsee:   3 
+portal: 137  nummightsee:  30 
+portal: 138  nummightsee:  38 
+portal: 139  nummightsee:   1 
+portal: 140  nummightsee:   5 
+portal: 141  nummightsee:  36 
+portal: 142  nummightsee:   3 
+portal: 143  nummightsee:  36 
+portal: 144  nummightsee:  31 
+portal: 145  nummightsee:   7 
+portal: 146  nummightsee:  30 
+portal: 147  nummightsee:   8 
+portal: 148  nummightsee:   2 
+portal: 149  nummightsee:  37 
+portal: 150  nummightsee:  34 
+portal: 151  nummightsee:   2 
+portal: 152  nummightsee:   2 
+portal: 153  nummightsee:  38 
+portal: 154  nummightsee:   2 
+portal: 155  nummightsee:   2 
+portal: 156  nummightsee:   2 
+portal: 157  nummightsee:  37 
+portal: 158  nummightsee:   2 
+portal: 159  nummightsee:   2 
+portal: 160  nummightsee:  40 
+portal: 161  nummightsee:   1 
+portal: 162  nummightsee:  38 
+portal: 163  nummightsee:   1 
+portal: 164  nummightsee:  29 
+portal: 165  nummightsee:  13 
+portal: 166  nummightsee:  29 
+portal: 167  nummightsee:  13 
+portal: 168  nummightsee:  29 
+portal: 169  nummightsee:  13 
+portal: 170  nummightsee:  29 
+portal: 171  nummightsee:  13 
+portal: 172  nummightsee:  29 
+portal: 173  nummightsee:  13 
+portal: 174  nummightsee:  30 
+portal: 175  nummightsee:  13 
+portal: 176  nummightsee:  30 
+portal: 177  nummightsee:  13 
+portal: 178  nummightsee:   9 
+portal: 179  nummightsee:  30 
+portal: 180  nummightsee:   9 
+portal: 181  nummightsee:  30 
+portal: 182  nummightsee:   9 
+portal: 183  nummightsee:  30 
+portal: 184  nummightsee:   9 
+portal: 185  nummightsee:  30 
+portal: 186  nummightsee:   9 
+portal: 187  nummightsee:  30 
+portal: 188  nummightsee:  24 
+portal: 189  nummightsee:  20 
+portal: 190  nummightsee:  35 
+portal: 191  nummightsee:  33 
+portal: 192  nummightsee:   4 
+portal: 193  nummightsee:  35 
+portal: 194  nummightsee:  23 
+portal: 195  nummightsee:  20 
+portal: 196  nummightsee:  34 
+portal: 197  nummightsee:  34 
+portal: 198  nummightsee:   4 
+portal: 199  nummightsee:  35 
+portal: 200  nummightsee:  15 
+portal: 201  nummightsee:  36 
+portal: 202  nummightsee:   4 
+portal: 203  nummightsee:  35 
+portal: 204  nummightsee:  23 
+portal: 205  nummightsee:  20 
+portal: 206  nummightsee:  14 
+portal: 207  nummightsee:  37 
+portal: 208  nummightsee:  23 
+portal: 209  nummightsee:  20 
+portal: 210  nummightsee:   4 
+portal: 211  nummightsee:  35 
+portal: 212  nummightsee:   4 
+portal: 213  nummightsee:  35 
+portal: 214  nummightsee:  23 
+portal: 215  nummightsee:  20 
+portal: 216  nummightsee:  23 
+portal: 217  nummightsee:  20 
+portal: 218  nummightsee:   1 
+portal: 219  nummightsee:  35 
+portal: 220  nummightsee:  13 
+portal: 221  nummightsee:  24 
+portal: 222  nummightsee:   2 
+portal: 223  nummightsee:  24 
+portal: 224  nummightsee:  13 
+portal: 225  nummightsee:  24 
+portal: 226  nummightsee:   3 
+portal: 227  nummightsee:  34 
+ (0.13 seconds)
+LeafThread:
+portal:   1  mightsee:   1  cansee:   1
+portal:   9  mightsee:   1  cansee:   1
+portal:  31  mightsee:   1  cansee:   1
+portal:  64  mightsee:   1  cansee:   1
+portal:  76  mightsee:   1  cansee:   1
+portal:  80  mightsee:   1  cansee:   1
+portal:  85  mightsee:   1  cansee:   1
+portal:  86  mightsee:   1  cansee:   1
+portal: 132  mightsee:   1  cansee:   1
+portal: 139  mightsee:   1  cansee:   1
+portal: 161  mightsee:   1  cansee:   1
+portal: 163  mightsee:   1  cansee:   1
+portal: 218  mightsee:   1  cansee:   1
+portal: 124  mightsee:   2  cansee:   2
+portal: 148  mightsee:   2  cansee:   2
+portal: 151  mightsee:   2  cansee:   2
+portal: 152  mightsee:   2  cansee:   2
+portal: 154  mightsee:   2  cansee:   2
+portal: 155  mightsee:   2  cansee:   2
+portal: 156  mightsee:   2  cansee:   2
+portal: 158  mightsee:   2  cansee:   2
+portal: 159  mightsee:   2  cansee:   2
+portal: 222  mightsee:   2  cansee:   2
+portal:  68  mightsee:   3  cansee:   3
+portal:  70  mightsee:   3  cansee:   3
+portal:  78  mightsee:   3  cansee:   3
+portal: 104  mightsee:   3  cansee:   3
+portal: 136  mightsee:   3  cansee:   3
+portal: 142  mightsee:   3  cansee:   3
+portal: 226  mightsee:   3  cansee:   3
+portal:  35  mightsee:   4  cansee:   4
+portal: 134  mightsee:   4  cansee:   4
+portal: 192  mightsee:   4  cansee:   4
+portal: 198  mightsee:   4  cansee:   4
+portal: 202  mightsee:   4  cansee:   4
+portal: 210  mightsee:   4  cansee:   4
+portal: 212  mightsee:   4  cansee:   4
+portal:   7  mightsee:   5  cansee:   5
+portal:  72  mightsee:   5  cansee:   5
+portal: 122  mightsee:   5  cansee:   5
+portal: 140  mightsee:   5  cansee:   5
+portal:  13  mightsee:   6  cansee:   6
+portal:  62  mightsee:   6  cansee:   6
+portal:  74  mightsee:   6  cansee:   6
+portal: 130  mightsee:   6  cansee:   6
+portal:  15  mightsee:   7  cansee:   3
+portal:  39  mightsee:   7  cansee:   7
+portal:  43  mightsee:   7  cansee:   7
+portal: 145  mightsee:   7  cansee:   7
+portal:  66  mightsee:   8  cansee:   8
+portal:  88  mightsee:   8  cansee:   8
+portal: 147  mightsee:   8  cansee:   7
+portal: 178  mightsee:   9  cansee:   9
+portal: 180  mightsee:   9  cansee:   9
+portal: 182  mightsee:   9  cansee:   9
+portal: 184  mightsee:   9  cansee:   9
+portal: 186  mightsee:   9  cansee:   9
+portal:  90  mightsee:  10  cansee:  10
+portal: 120  mightsee:  10  cansee:  10
+portal: 114  mightsee:  12  cansee:  12
+portal: 118  mightsee:  12  cansee:  12
+portal: 126  mightsee:  13  cansee:   9
+portal: 128  mightsee:  13  cansee:   9
+portal: 165  mightsee:  13  cansee:   8
+portal: 167  mightsee:  13  cansee:   8
+portal: 169  mightsee:  13  cansee:   8
+portal: 171  mightsee:  13  cansee:   8
+portal: 173  mightsee:  13  cansee:   8
+portal: 175  mightsee:  13  cansee:  12
+portal: 177  mightsee:  13  cansee:  12
+portal: 220  mightsee:  13  cansee:   8
+portal: 224  mightsee:  13  cansee:   8
+portal:  53  mightsee:  14  cansee:   6
+portal:  55  mightsee:  14  cansee:   6
+portal: 106  mightsee:  14  cansee:   9
+portal: 108  mightsee:  14  cansee:  14
+portal: 112  mightsee:  14  cansee:  14
+portal: 206  mightsee:  14  cansee:   9
+portal:  10  migportahtsee:  15  cansee:  1l: 200  mightsee:  15  cansee:  105
+
+portal:   2  mightsee:  16  cansee:  15
+portal:   4  mightsee:  16  cansee:  14
+portal:  22  mightsee:  16  cansee:  11
+portal:  24  mightsee:  16  cansee:  15
+portal:  26  mightsee:  16  cansee:  14
+portal:  47  mightsee:  16  cansee:  16
+portal:  49  mightsee:  16  cansee:  16
+portal: 100  mightsee:  16  cansee:  16
+portal: 102  mightsee:  16  cansee:  16
+portal:  57  mightsee:  17  cansee:   9
+portal:  82  mightsee:  17  cansee:  12
+portal:  19  mightsee:  18  cansee:  14
+portal:  51  mightsee:  18  cansee:  18
+portal:  58  mightsee:  18  cansee:  18
+portal:  60  mightsee:  18  cansee:  18
+portal:  20  mightsee:  19  cansee:  15
+portal:  21  mightsee:  19  cansee:  13
+portal:  11  mightsee:  20  cansee:   3
+portal:  18  mightsee:  20  cansee:  16
+portal: 189  mightsee:  20  cansee:  19
+portal: 195  mightsee:  20  cansee:  13
+portal: 205  mightsee:  20  cansee:  15
+portal: 209  mightsee:  20  cansee:  15
+portal: 215  mightsee:  20  cansee:  15
+portal:  93  mightsee:  21  cansee:  21
+portal:  95  mightsee:  21  cansee:  21
+portal: 217  mightsee:  20  cansee:  15
+portal:  97  mightsee:  21  cansee:  21
+portal:  99  mightsee:  21  cansee:  21
+portal:  50  mightsee:  22  cansee:  21
+portal:  59  mightsee:  22  cansee:  19
+portal:  61  mightsee:  22  cansee:  19
+portal:  83  mightsee:  22  cansee:  17
+portal: 107  mightsee:  23  cansee:  14
+portal: 194  mightsee:  23  cansee:   8
+portal: 204  mightsee:  23  cansee:   8
+portal: 208  mightsee:  23  cansee:   8
+portal: 214  mightsee:  23  cansee:   8
+portal: 216  mightsee:  23  cansee:   8
+portal:   3  mightsee:  24  cansee:  10
+portal:   5  mightsee:  24  cansee:  10
+portal:  17  mightsee:  24  cansee:  11
+portal:  23  mightsee:  24  cansee:   9
+portal:  25  mightsee:  24  cansee:  10
+portal:  27  mightsee:  24  cansee:  10
+portal: 188  mightsee:  24  cansee:  13
+portal: 223  mightsee:  24  cansee:  19
+portal:  29  mightsee:  25  cansee:  12
+portal: 221  mightsee:  24  cansee:  19
+portal: 225  mightsee:  24  cansee:  19
+portal:  46  mightsee:  25  cansee:  24
+portal:  48  mightsee:  25  cansee:  25
+portal: 101  mightsee:  25  cansee:  22
+portal: 103  mightsee:  25  cansee:  22
+portal: 111  mightsee:  25  cansee:  25
+portal: 117  mightsee:  25  cansee:  25
+portal: 109  mightsee:  27  cansee:  23
+portal: 113  mightsee:  27  cansee:  23
+portal:  33  mightsee:  28  cansee:   6
+portal:  37  mightsee:  28  cansee:  14
+portal:  40  mightsee:  29  cansee:  29
+portal:  44  mightsee:  29  cansee:  29
+portal:  56  mightsee:  29  cansee:  29
+portal:  89  mightsee:  28  cansee:  18
+portal: 105  mightsee:  29  cansee:  21
+portal: 115  mightsee:  29  cansee:  23
+portal: 119  mightsee:  29  cansee:  23
+portal: 164  mightsee:  29  cansee:  14
+portal: 166  mightsee:  29  cansee:  14
+portal: 168  mightsee:  29  cansee:  14
+portal: 170  mightsee:  29  cansee:  12
+portal: 172  mightsee:  29  cansee:  14
+portal:  81  mightsee:  30  cansee:  19
+portal:  91  mightsee:  30  cansee:  24
+portal: 121  mightsee:  30  cansee:  24
+portal: 137  mightsee:  30  cansee:  18
+portal: 146  mightsee:  30  cansee:  15
+portal: 174  mightsee:  30  cansee:  19
+portal: 176  mightsee:  30  cansee:  19
+portal: 179  mightsee:  30  cansee:  12
+portal: 181  mightsee:  30  cansee:  12
+portal: 183  mightsee:  30  cansee:  12
+portal: 185  mightsee:  30  cansee:  12
+portal: 187  mightsee:  30  cansee:  12
+portal:  41  mightsee:  31  cansee:  17
+portal:  73  mightsee:  31  cansee:  23
+portal: 125  mightsee:  31  cansee:  19
+portal: 127  mightsee:  31  cansee:  19
+portal: 129  mightsee:  31  cansee:  19
+portal: 131  mightsee:  31  cansee:  21
+portal: 144  mightsee:  31  cansee:  16
+portal:  45  mightsee:  32  cansee:  19
+portal: 135  mightsee:  32  cansee:  21
+portal:  52  mightsee:  33  cansee:  33
+portal:  54  mightsee:  33  cansee:  33
+portal:  65  mightsee:  33  cansee:  20
+portal: 191  mightsee:  33  cansee:  14
+portal: 150  mightsee:  34  cansee:  10
+portal: 196  mightsee:  34  cansee:  13
+portal:  36  mightsee:  34  cansee:  34
+portal:  32  mightsee:  34  cansee:  34
+portal: 197  mightsee:  34  cansee:  15
+portal: 227  mightsee:  34  cansee:  23
+portal: 123  mightsee:  35  cansee:  29
+portal: 190  mightsee:  35  cansee:  14
+portal: 193  mightsee:  35  cansee:  17
+portal: 199  mightsee:  35  cansee:  17
+portal: 203  mightsee:  35  cansee:  17
+portal: 211  mightsee:  35  cansee:  17
+portal: 213  mightsee:  35  cansee:  17
+portal: 219  mightsee:  35  cansee:  26
+portal:  28  mightsee:  36  cansee:  24
+portal: 141  mightsee:  36  cansee:   6
+portal: 133  mightsee:  36  cansee:  20
+portal: 143  mightsee:  36  cansee:  12
+portal: 201  mightsee:  36  cansee:  16
+portal:  16  mightsee:  37  cansee:  23
+portal: 149  mightsee:  37  cansee:  10
+portal: 157  mightsee:  37  cansee:   3
+portal: 207  mightsee:  37  cansee:  17
+portal: 138  mightsee:  38  cansee:  11
+portal: 153  mightsee:  38  cansee:  14
+portal: 110  mightsee:  40  cansee:  32
+portal: 116  mightsee:  40  cansee:  31
+portal: 160  mightsee:  40  cansee:  18
+portal: 162  mightsee:  38  cansee:  21
+portal:  92  mightsee:  42  cansee:  31
+portal:  94  mightsee:  42  cansee:  33
+portal:  96  mightsee:  42  cansee:  34
+portal:  98  mightsee:  42  cansee:  34
+portal:  14  mightsee:  46  cansee:  11
+portal:  75  mightsee:  46  cansee:  29
+portal:  12  mightsee:  47  cansee:  12
+portal:   8  mightsee:  51  cansee:   8
+portal:  63  mightsee:  47  cansee:  29
+portal:  67  mightsee:  48  cansee:  31
+portal:  71  mightsee:  51  cansee:  33
+portal:  69  mightsee:  52  cansee:  29
+portal:  79  mightsee:  52  cansee:  30
+portal:  38  mightsee:  53  cansee:  41
+portal:  84  mightsee:  53  cansee:  31
+portal:  42  mightsee:  53  cansee:  41
+portal:  87  mightsee:  54  cansee:  28
+portal:   6  mightsee:  55  cansee:  28
+portal:  77  mightsee:  55  cansee:  24
+portal:   0  mightsee:  56  cansee:  29
+portal:  30  mightsee:  57  cansee:  32
+portal:  34  mightsee:  56  cansee:  36
+ (0.17 seconds)
+leaf    0 :   30 visible
+leaf    1 :   31 visible
+leaf    2 :    9 visible
+leaf    3 :   29 visible
+leaf    4 :   18 visible
+leaf    5 :   43 visible
+leaf    6 :   30 visible
+leaf    7 :   31 visible
+leaf    8 :   36 visible
+leaf    9 :   33 visible
+leaf   10 :   38 visible
+leaf   11 :   46 visible
+leaf   12 :   46 visible
+leaf   13 :   48 visible
+leaf   14 :   37 visible
+leaf   15 :   37 visible
+leaf   16 :   38 visible
+leaf   17 :   48 visible
+leaf   18 :   39 visible
+leaf   19 :   34 visible
+leaf   20 :   27 visible
+leaf   21 :   21 visible
+leaf   22 :   20 visible
+leaf   23 :   35 visible
+leaf   24 :   32 visible
+leaf   25 :   33 visible
+leaf   26 :   37 visible
+leaf   27 :   37 visible
+leaf   28 :   22 visible
+leaf   29 :   37 visible
+leaf   30 :   37 visible
+leaf   31 :   36 visible
+leaf   32 :   36 visible
+leaf   33 :   34 visible
+leaf   34 :   34 visible
+leaf   35 :   26 visible
+leaf   36 :   21 visible
+leaf   37 :   26 visible
+leaf   38 :   21 visible
+leaf   39 :   30 visible
+leaf   40 :   12 visible
+leaf   41 :   26 visible
+leaf   42 :   23 visible
+leaf   43 :   11 visible
+leaf   44 :   15 visible
+leaf   45 :    4 visible
+leaf   46 :    4 visible
+leaf   47 :   17 visible
+leaf   48 :   23 visible
+leaf   49 :   27 visible
+leaf   50 :   27 visible
+leaf   51 :   18 visible
+leaf   52 :   18 visible
+leaf   53 :   18 visible
+leaf   54 :   18 visible
+leaf   55 :   18 visible
+leaf   56 :   18 visible
+leaf   57 :   27 visible
+leaf   58 :   34 visible
+leaf   59 :   25 visible
+leaf   60 :   21 visible
+leaf   61 :   25 visible
+leaf   62 :   27 visible
+average leafs visible: 27
+g_visdatasize:2821  compressed from 504
+
+Object names  Objects/Maxobjs  Memory / Maxmem  Fullness
+------------  ---------------  ---------------  --------
+models             37/512         2368/32768    ( 7.2%)
+planes           2395/32768      47900/655360   ( 7.3%)
+vertexes         4964/65535      59568/786420   ( 7.6%)
+nodes            2044/32767      49056/786408   ( 6.2%)
+texinfos         1304/32767      52160/1310680  ( 4.0%)
+faces            3257/65535      65140/1310700  ( 5.0%)
+* worldfaces     2015/32768          0/0        ( 6.1%)
+clipnodes        3117/32767      24936/262136   ( 9.5%)
+leaves           1367/32760      38276/917280   ( 4.2%)
+* worldleaves     647/8192           0/0        ( 7.9%)
+marksurfaces     4263/65535       8526/131070   ( 6.5%)
+surfedges       15534/512000     62136/2048000  ( 3.0%)
+edges            8254/256000     33016/1024000  ( 3.2%)
+texdata          [variable]     182668/33554432 ( 0.5%)
+lightdata        [variable]          0/50331648 ( 0.0%)
+visdata          [variable]       2821/8388608  ( 0.0%)
+entdata          [variable]      17842/2097152  ( 0.9%)
+* AllocBlock        4/64             0/0        ( 6.3%)
+160 textures referenced
+=== Total BSP file data space used: 646413 bytes ===
+Wad files required to run the map: "halflife.wad;"
+0.34 seconds elapsed
+
+-----   END   hlvis -----
+
+
+
+hlrad v3.4 VL34 64-bit (Aug 17 2015)
+Zoner's Half-Life Compilation Tools -- Custom Build
+Based on code modifications by Sean 'Zoner' Cavanaugh
+Based on Valve's version, modified with permission.
+Submit detailed bug reports to (vluzacn@163.com)
+-----  BEGIN  hlrad -----
+Command line: "D:\Program Files\Valve\Vluzacn's ZHLT v34\tools\hlrad_x64.exe" -high -extra -chart -estimate -verbose -lights stalklab -dscale 1 -compress 0 -rgbcompress 0 -notexscale -texlightgap 15.0 -chop 32 -texchop 8 -limiter -1 D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b 
+Arguments: -high -extra -chart -estimate -verbose -lights stalklab -dscale 1 -compress 0 -rgbcompress 0 -notexscale -texlightgap 15.0 -chop 32 -texchop 8 -limiter -1 D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b 
+
+-= Current hlrad Settings =-
+Name                | Setting             | Default
+--------------------|---------------------|-------------------------
+threads              [                 8 ] [            Varies ]
+verbose              [                on ] [               off ]
+log                  [                on ] [                on ]
+developer            [                 0 ] [                 0 ]
+chart                [                on ] [               off ]
+estimate             [                on ] [               off ]
+max texture memory   [          33554432 ] [          33554432 ]
+max lighting memory  [          50331648 ] [          50331648 ]
+priority             [              High ] [            Normal ]
+
+fast rad             [               off ] [               off ]
+vismatrix algorithm  [            Sparse ] [            Sparse ]
+oversampling (-extra)[                on ] [               off ]
+bounces              [                 8 ] [                 8 ]
+ambient light        [ 0.000 0.000 0.000 ] [ 0.000 0.000 0.000 ]
+light limit threshold[              None ] [           188.000 ]
+circus mode          [               off ] [               off ]
+
+smoothing threshold  [            50.000 ] [            50.000 ]
+smoothing threshold 2[         no change ] [         no change ]
+direct threshold     [            10.000 ] [            10.000 ]
+direct light scale   [             1.000 ] [             1.000 ]
+coring threshold     [             0.010 ] [             0.010 ]
+patch interpolation  [                on ] [                on ]
+
+texscale             [               off ] [                on ]
+patch subdividing    [                on ] [                on ]
+chop value           [            32.000 ] [            64.000 ]
+texchop value        [             8.000 ] [            32.000 ]
+
+global fade          [             1.000 ] [             1.000 ]
+global texlight gap  [            15.000 ] [             0.000 ]
+global light scale   [ 2.000 2.000 2.000 ] [ 2.000 2.000 2.000 ]
+global gamma         [ 0.550 0.550 0.550 ] [ 0.550 0.550 0.550 ]
+global light scale   [             2.000 ] [             2.000 ]
+global sky diffusion [             1.000 ] [             1.000 ]
+
+spread angles        [                on ] [                on ]
+opaque entities      [                on ] [                on ]
+sky lighting fix     [                on ] [                on ]
+incremental          [               off ] [               off ]
+dump                 [               off ] [               off ]
+
+colour jitter        [       0.0 0.0 0.0 ] [       0.0 0.0 0.0 ]
+monochromatic jitter [       0.0 0.0 0.0 ] [       0.0 0.0 0.0 ]
+
+custom shadows with bounce light
+                     [               off ] [               off ]
+rgb transfers        [               off ] [               off ]
+minimum final light  [                 0 ] [                 0 ]
+size of transfer     [         0 (32bit) ] [         1 (16bit) ]
+size of rgbtransfer  [         0 (96bit) ] [         2 (32bit) ]
+soft sky             [                on ] [                on ]
+translucent depth    [             2.000 ] [             2.000 ]
+block opaque         [                on ] [                on ]
+ignore textures      [               off ] [               off ]
+reflectivity gamma   [             1.760 ] [             1.760 ]
+reflectivity scale   [             0.700 ] [             0.700 ]
+blur size            [             1.500 ] [             1.500 ]
+no emitter range     [               off ] [               off ]
+wall bleeding fix    [                on ] [                on ]
+
+
+Load Textures:
+Using Wadfile: D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b.wa_
+160 textures referenced
+Reading texlights from 'D:\Program Files\Valve\Vluzacn's ZHLT v34\tools\lights.rad'
+Reading texlights from 'D:\Program Files\Valve\Vluzacn's ZHLT v34\tools\stalklab.rad'
+11 opaque models
+339 opaque faces
+3257 faces
+Create Patches : 10548 base patches
+36949 square feet [5320695.50 square inches]
+770 direct lights and 0 fast direct lights
+2 light styles
+
+FindFacePositions:
+ (0.20 seconds)
+BuildFacelights:
+ (14.42 seconds)
+BuildVisLeafs:
+ (1.74 seconds)
+visibility matrix   :   3.6 megs
+MakeScales:
+ (0.99 seconds)
+Transfer Lists :     7806910 :     7.81M transfers
+       Indices :     4594100 :     4.38M bytes
+          Data :    31258939 :    29.81M bytes
+Bounce 1 GatherLight:
+ (0.35 seconds)
+Bounce 2 GatherLight:
+ (0.36 seconds)
+Bounce 3 GatherLight:
+ (0.36 seconds)
+Bounce 4 GatherLight:
+ (0.36 seconds)
+Bounce 5 GatherLight:
+ (0.35 seconds)
+Bounce 6 GatherLight:
+ (0.36 seconds)
+Bounce 7 GatherLight:
+ (0.35 seconds)
+Bounce 8 GatherLight:
+ (0.36 seconds)
+CreateTriangulations:
+ (0.13 seconds)
+AddPatchLights:
+ (0.54 seconds)
+FinalLightFace:
+ (0.11 seconds)
+
+Embed Lightmap : added 26 texinfos and textures (113592 bytes)
+
+Object names  Objects/Maxobjs  Memory / Maxmem  Fullness
+------------  ---------------  ---------------  --------
+models             37/512         2368/32768    ( 7.2%)
+planes           2395/32768      47900/655360   ( 7.3%)
+vertexes         4964/65535      59568/786420   ( 7.6%)
+nodes            2044/32767      49056/786408   ( 6.2%)
+texinfos         1330/32767      53200/1310680  ( 4.1%)
+faces            3257/65535      65140/1310700  ( 5.0%)
+* worldfaces     2015/32768          0/0        ( 6.1%)
+clipnodes        3117/32767      24936/262136   ( 9.5%)
+leaves           1367/32760      38276/917280   ( 4.2%)
+* worldleaves     647/8192           0/0        ( 7.9%)
+marksurfaces     4263/65535       8526/131070   ( 6.5%)
+surfedges       15534/512000     62136/2048000  ( 3.0%)
+edges            8254/256000     33016/1024000  ( 3.2%)
+texdata          [variable]     296364/33554432 ( 0.9%)
+lightdata        [variable]     166950/50331648 ( 0.3%)
+visdata          [variable]       2821/8388608  ( 0.0%)
+entdata          [variable]      17842/2097152  ( 0.9%)
+* AllocBlock        4/64             0/0        ( 6.3%)
+186 textures referenced
+=== Total BSP file data space used: 928099 bytes ===
+Wad files required to run the map: "halflife.wad;"
+21.31 seconds elapsed
+
+-----   END   hlrad -----
+
+
+

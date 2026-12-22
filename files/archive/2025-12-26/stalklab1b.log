@@ -1,0 +1,2604 @@
+hlcsg v3.4 VL34 64-bit (Aug 17 2015)
+Zoner's Half-Life Compilation Tools -- Custom Build
+Based on code modifications by Sean 'Zoner' Cavanaugh
+Based on Valve's version, modified with permission.
+Submit detailed bug reports to (vluzacn@163.com)
+-----  BEGIN  hlcsg -----
+Command line: "D:\Program Files\Valve\Vluzacn's ZHLT v34\tools\hlcsg_x64.exe" -high -cliptype precise -chart -estimate -verbose D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b 
+Arguments: -high -cliptype precise -chart -estimate -verbose D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b -wadautodetect 
+Entering D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b.map
+Load map:D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b.map
+ 1108 brushes
+    0 map entities 
+  107 engine entities
+
+Current hlcsg Settings
+Name                 |  Setting  |  Default
+---------------------|-----------|-------------------------
+threads               [       8 ] [  Varies ]
+verbose               [      on ] [     off ]
+log                   [      on ] [      on ]
+reset logfile         [      on ] [      on ]
+developer             [       0 ] [       0 ]
+chart                 [      on ] [     off ]
+estimate              [      on ] [     off ]
+max texture memory    [ 33554432 ] [ 33554432 ]
+max lighting memory   [ 50331648 ] [ 50331648 ]
+priority              [    High ] [  Normal ]
+
+noclip                [     off ] [     off ]
+null texture stripping[      on ] [      on ]
+clipnode economy mode [     off ] [     off ]
+clip hull type        [ precise ] [  simple ]
+onlyents              [     off ] [     off ]
+wadtextures           [      on ] [      on ]
+skyclip               [      on ] [      on ]
+hullfile              [    None ] [    None ]
+wad configuration file[    None ] [    None ]
+wad.cfg group name    [    None ] [    None ]
+nullfile              [    None ] [    None ]
+nullify trigger       [      on ] [      on ]
+min surface area      [   0.000 ] [   0.000 ]
+brush union threshold [   0.000 ] [   0.000 ]
+map scaling           [    None ] [    None ]
+light name optimize   [      on ] [      on ]
+convert game_text     [      on ] [      on ]
+
+Using mapfile wad configuration
+Wadfiles not in use by the map will be excluded
+Wadinclude list :
+[zhlt.wad]
+
+CreateBrush:
+ (0.15 seconds)
+World bounds: (-692 -360 -32) to (673 1300 208)
+11184 map planes
+CSGBrush:
+ (0.22 seconds)
+10248 csg faces
+ 4153 used faces
+    0 tiny faces
+    0 tiny clips
+
+added 34 additional animating textures.
+TEX_InitFromWad & AddAnimatingTextures elapsed time = 0ms
+FindTextures elapsed time = 0ms
+Including Wadfile: /Program Files/Valve/Vluzacn's ZHLT v34/tools/zhlt.wad
+ - Contains 1 used texture, 0.61 percent of map (19 textures in wad)
+Using Wadfile: /SteamLibrary/steamapps/common/Half-Life/valve/halflife.wad
+ - Contains 160 used textures, 98.16 percent of map (3116 textures in wad)
+Using Wadfile: /SteamLibrary/steamapps/common/Half-Life/stalklab/waifus.wad
+ - Contains 2 used textures, 1.23 percent of map (138 textures in wad)
+
+Wad files required to run the map: "halflife.wad;waifus.wad;"
+qsort(miptex) elapsed time = 0ms
+Texture usage is at 1.40 mb (of 32.00 mb MAX)
+LoadLump() elapsed time = 0ms
+
+Object names  Objects/Maxobjs  Memory / Maxmem  Fullness
+------------  ---------------  ---------------  --------
+models              0/512            0/32768    ( 0.0%)
+planes          11184/32768     223680/655360   (34.1%)
+vertexes            0/65535          0/786420   ( 0.0%)
+nodes               0/32767          0/786408   ( 0.0%)
+texinfos         1772/32767      70880/1310680  ( 5.4%)
+faces               0/65535          0/1310700  ( 0.0%)
+* worldfaces        0/32768          0/0        ( 0.0%)
+clipnodes           0/32767          0/262136   ( 0.0%)
+leaves              0/32760          0/917280   ( 0.0%)
+* worldleaves       0/8192           0/0        ( 0.0%)
+marksurfaces        0/65535          0/131070   ( 0.0%)
+surfedges           0/512000         0/2048000  ( 0.0%)
+edges               0/256000         0/1024000  ( 0.0%)
+texdata          [variable]       8288/33554432 ( 0.0%)
+lightdata        [variable]          0/50331648 ( 0.0%)
+visdata          [variable]          0/8388608  ( 0.0%)
+entdata          [variable]      18952/2097152  ( 0.9%)
+* AllocBlock        0/64             0/0        ( 0.0%)
+163 textures referenced
+=== Total BSP file data space used: 321800 bytes ===
+Wad files required to run the map: "halflife.wad;waifus.wad;"
+0.64 seconds elapsed
+
+-----   END   hlcsg -----
+
+
+
+hlbsp v3.4 VL34 64-bit (Aug 17 2015)
+Zoner's Half-Life Compilation Tools -- Custom Build
+Based on code modifications by Sean 'Zoner' Cavanaugh
+Based on Valve's version, modified with permission.
+Submit detailed bug reports to (vluzacn@163.com)
+-----  BEGIN  hlbsp -----
+Command line: "D:\Program Files\Valve\Vluzacn's ZHLT v34\tools\hlbsp_x64.exe" -high -chart -estimate -verbose -maxnodesize 1024 D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b 
+Arguments: -high -chart -estimate -verbose -maxnodesize 1024 D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b 
+
+Current hlbsp Settings
+Name               |  Setting  |  Default
+-------------------|-----------|-------------------------
+threads             [       8 ] [  Varies ]
+verbose             [      on ] [     off ]
+log                 [      on ] [      on ]
+developer           [       0 ] [       0 ]
+chart               [      on ] [     off ]
+estimate            [      on ] [     off ]
+max texture memory  [ 33554432 ] [ 33554432 ]
+priority            [    High ] [  Normal ]
+
+noclip              [     off ] [     off ]
+nofill              [     off ] [     off ]
+noinsidefill        [     off ] [     off ]
+noopt               [     off ] [     off ]
+no clipnode merging [     off ] [     off ]
+null tex. stripping [      on ] [      on ]
+notjunc             [     off ] [     off ]
+nobrink             [     off ] [     off ]
+subdivide size      [     240 ] [     240 ] (Min 64) (Max 512)
+max node size       [    1024 ] [    1024 ] (Min 64) (Max 65536)
+remove hull 2       [     off ] [     off ]
+
+
+ReadSurfs (line 136): skipping a surfaceReadSurfs (line 141): skipping a surfaceReadSurfs (line 206): skipping a surfaceReadSurfs (line 211): skipping a surface---- MergeAll ----
+5504 mergefaces
+SolidBSP [hull 0] 500...1000...1500...1561 (0.19 seconds)
+----- FillOutside ----
+    0 outleafs
+  738 freed faces
+  810 keep faces
+    3 falsenodes
+BSP generation successful, writing portal file 'D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b.prt'
+---- tjunc ----
+3194 world edges  10106 edge points
+1890 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+2504 mergefaces
+SolidBSP [hull 1] 500...820 (0.07 seconds)
+----- FillOutside ----
+  380 outleafs
+  542 freed faces
+  564 keep faces
+    2 falsenodes
+---- MergeAll ----
+2150 mergefaces
+SolidBSP [hull 2] 500...689 (0.05 seconds)
+----- FillOutside ----
+  358 outleafs
+  512 freed faces
+  464 keep faces
+    2 falsenodes
+---- MergeAll ----
+2550 mergefaces
+SolidBSP [hull 3] 500...825 (0.07 seconds)
+----- FillOutside ----
+  378 outleafs
+  542 freed faces
+  584 keep faces
+    2 falsenodes
+---- MergeAll ----
+36 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+38 world edges  82 edge points
+3 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+78 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+68 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+78 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+36 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+38 world edges  82 edge points
+3 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+78 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+68 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+78 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+52 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+56 world edges  112 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+136 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+154 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+136 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+368 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+237 world edges  718 edge points
+153 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+146 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+144 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+146 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+68 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+50 world edges  136 edge points
+28 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+44 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+44 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+44 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+214 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+136 world edges  417 edge points
+66 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+74 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+60 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+74 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+146 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+93 world edges  290 edge points
+70 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+144 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+92 world edges  288 edge points
+72 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+144 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+92 world edges  288 edge points
+72 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+142 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+118 world edges  300 edge points
+58 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+146 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+146 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+146 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+220 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+195 world edges  473 edge points
+63 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+162 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+162 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+162 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+220 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+195 world edges  473 edge points
+63 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+220 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+195 world edges  473 edge points
+63 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+92 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+72 world edges  184 edge points
+40 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+26 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+27 world edges  58 edge points
+2 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+20 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+20 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+20 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+144 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+92 world edges  288 edge points
+72 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+220 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+195 world edges  473 edge points
+63 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+154 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+154 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+154 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+112 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+102 world edges  258 edge points
+44 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+68 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+68 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+68 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+136 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+118 world edges  311 edge points
+53 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+104 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+104 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+220 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+195 world edges  473 edge points
+63 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+108 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+16 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+16 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+16 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+12 world edges  24 edge points
+0 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+28 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+26 world edges  66 edge points
+4 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+ReadSurfs (line 11): skipping a surfaceReadSurfs (line 16): skipping a surfaceReadSurfs (line 31): skipping a surfaceReadSurfs (line 36): skipping a surface---- MergeAll ----
+44 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+46 world edges  94 edge points
+4 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+24 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+118 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+81 world edges  236 edge points
+62 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+28 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+28 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+118 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+81 world edges  236 edge points
+62 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+28 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+28 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+118 mergefaces
+----- SolidBSP -----
+---- tjunc ----
+81 world edges  236 edge points
+62 edges added by tjunctions
+0 faces added by tjunctions
+---- MergeAll ----
+28 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+12 mergefaces
+----- SolidBSP -----
+---- MergeAll ----
+28 mergefaces
+----- SolidBSP -----
+--- FinishBSPFile ---
+Reduced 3411 clipnodes to 3166
+Reduced 1772 texinfos to 1416
+Reduced 163 texdatas to 159 (8288 bytes to 7000)
+Reduced 11184 planes to 2505
+FixBrinks:
+Increased 3166 clipnodes to 3220.
+
+Object names  Objects/Maxobjs  Memory / Maxmem  Fullness
+------------  ---------------  ---------------  --------
+models             34/512         2176/32768    ( 6.6%)
+planes           2505/32768      50100/655360   ( 7.6%)
+vertexes         6065/65535      72780/786420   ( 9.3%)
+nodes            2457/32767      58968/786408   ( 7.5%)
+texinfos         1416/32767      56640/1310680  ( 4.3%)
+faces            4061/65535      81220/1310700  ( 6.2%)
+* worldfaces     2397/32768          0/0        ( 7.3%)
+clipnodes        3220/32767      25760/262136   ( 9.8%)
+leaves           1549/32760      43372/917280   ( 4.7%)
+* worldleaves     767/8192           0/0        ( 9.4%)
+marksurfaces     5328/65535      10656/131070   ( 8.1%)
+surfedges       19426/512000     77704/2048000  ( 3.8%)
+edges           10211/256000     40844/1024000  ( 4.0%)
+texdata          [variable]       7000/33554432 ( 0.0%)
+lightdata        [variable]          0/50331648 ( 0.0%)
+visdata          [variable]          0/8388608  ( 0.0%)
+entdata          [variable]      18952/2097152  ( 0.9%)
+* AllocBlock        5/64             0/0        ( 7.8%)
+159 textures referenced
+=== Total BSP file data space used: 546172 bytes ===
+Wad files required to run the map: "halflife.wad;waifus.wad;"
+1.14 seconds elapsed
+
+-----   END   hlbsp -----
+
+
+
+hlvis v3.4 VL34 64-bit (Aug 17 2015)
+Zoner's Half-Life Compilation Tools -- Custom Build
+Based on code modifications by Sean 'Zoner' Cavanaugh
+Based on Valve's version, modified with permission.
+Submit detailed bug reports to (vluzacn@163.com)
+-----  BEGIN  hlvis -----
+Command line: "D:\Program Files\Valve\Vluzacn's ZHLT v34\tools\hlvis_x64.exe" -high -full -chart -estimate -verbose D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b 
+Arguments: -high -full -chart -estimate -verbose D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b 
+ 160 portalleafs
+ 371 numportals
+
+-= Current hlvis Settings =-
+Name               |  Setting  |  Default
+-------------------|-----------|-------------------------
+threads             [       8 ] [  Varies ]
+verbose             [      on ] [     off ]
+log                 [      on ] [      on ]
+developer           [       0 ] [       0 ]
+chart               [      on ] [     off ]
+estimate            [      on ] [     off ]
+max texture memory  [ 33554432 ] [ 33554432 ]
+max vis distance    [       0 ] [       0 ]
+priority            [    High ] [  Normal ]
+
+fast vis            [     off ] [     off ]
+full vis            [      on ] [     off ]
+
+
+BasePortalVis:
+portal:   0  nummightsee:  29 
+portal:   1  nummightsee:  89 
+portal:   2  nummightsee: 151 
+portal:   3  nummightsee:   2 
+portal:   4  nummightsee:  30 
+portal:   5  nummightsee:  73 
+portal:   6  nummightsee:  30 
+portal:   7  nummightsee:  88 
+portal:   8  nummightsee:  30 
+portal:   9  nummightsee:  73 
+portal:  10  nummightsee:  62 
+portal:  11  nummightsee:   7 
+portal:  12  nummightsee: 149 
+portal:  13  nummightsee:   7 
+portal:  14  nummightsee: 149 
+portal:  15  nummightsee:   7 
+portal:  16  nummightsee: 134 
+portal:  17  nummightsee:   7 
+portal:  18  nummightsee: 139 
+portal:  19  nummightsee:   1 
+portal:  20  nummightsee: 140 
+portal:  21  nummightsee:  19 
+portal:  22  nummightsee: 130 
+portal:  23  nummightsee:   2 
+portal:  24  nummightsee: 140 
+portal:  25  nummightsee:  19 
+portal:  26  nummightsee: 140 
+portal:  27  nummightsee:  19 
+portal:  28  nummightsee:  74 
+portal:  29  nummightsee:  83 
+portal:  30  nummightsee: 140 
+portal:  31  nummightsee:  19 
+portal:  32  nummightsee:  70 
+portal:  33  nummightsee:  87 
+portal:  34  nummightsee:  67 
+portal:  35  nummightsee:  89 
+portal:  36  nummightsee: 140 
+portal:  37  nummightsee:  19 
+portal:  38  nummightsee: 126 
+portal:  39  nummightsee:  37 
+portal:  40  nummightsee: 120 
+portal:  41  nummightsee:  16 
+portal:  42  nummightsee: 120 
+portal:  43  nummightsee:  16 
+portal:  44  nummightsee: 120 
+portal:  45  nummightsee:  16 
+portal:  46  nummightsee: 120 
+portal:  47  nummightsee:  16 
+portal:  48  nummightsee: 122 
+portal:  49  nummightsee:  14 
+portal:  50  nummightsee: 122 
+portal:  51  nummightsee:  14 
+portal:  52  nummightsee: 122 
+portal:  53  nummightsee:  14 
+portal:  54  nummightsee: 122 
+portal:  55  nummightsee:  14 
+portal:  56  nummightsee: 130 
+portal:  57  nummightsee:  20 
+portal:  58  nummightsee: 127 
+portal:  59  nummightsee:  37 
+portal:  60  nummightsee:  31 
+portal:  61  nummightsee:  74 
+portal:  62  nummightsee: 148 
+portal:  63  nummightsee:   8 
+portal:  64  nummightsee: 149 
+portal:  65  nummightsee:   8 
+portal:  66  nummightsee: 149 
+portal:  67  nummightsee:   8 
+portal:  68  nummightsee:  31 
+portal:  69  nummightsee:  75 
+portal:  70  nummightsee: 153 
+portal:  71  nummightsee:  12 
+portal:  72  nummightsee: 154 
+portal:  73  nummightsee:  12 
+portal:  74  nummightsee: 123 
+portal:  75  nummightsee:  16 
+portal:  76  nummightsee:  34 
+portal:  77  nummightsee:  60 
+portal:  78  nummightsee:  31 
+portal:  79  nummightsee:  74 
+portal:  80  nummightsee: 122 
+portal:  81  nummightsee:  17 
+portal:  82  nummightsee:  54 
+portal:  83  nummightsee:  60 
+portal:  84  nummightsee: 120 
+portal:  85  nummightsee:  25 
+portal:  86  nummightsee: 107 
+portal:  87  nummightsee:  20 
+portal:  88  nummightsee: 120 
+portal:  89  nummightsee:  24 
+portal:  90  nummightsee: 107 
+portal:  91  nummightsee:  19 
+portal:  92  nummightsee: 107 
+portal:  93  nummightsee:  20 
+portal:  94  nummightsee: 130 
+portal:  95  nummightsee:  20 
+portal:  96  nummightsee: 130 
+portal:  97  nummightsee:  20 
+portal:  98  nummightsee: 131 
+portal:  99  nummightsee:  20 
+portal: 100  nummightsee: 131 
+portal: 101  nummightsee:  20 
+portal: 102  nummightsee: 131 
+portal: 103  nummightsee:  20 
+portal: 104  nummightsee: 131 
+portal: 105  nummightsee:  20 
+portal: 106  nummightsee: 131 
+portal: 107  nummightsee:  19 
+portal: 108  nummightsee: 131 
+portal: 109  nummightsee:  20 
+portal: 110  nummightsee:  30 
+portal: 111  nummightsee:  88 
+portal: 112  nummightsee:  30 
+portal: 113  nummightsee:  73 
+portal: 114  nummightsee:  30 
+portal: 115  nummightsee:  73 
+portal: 116  nummightsee:  30 
+portal: 117  nummightsee:  73 
+portal: 118  nummightsee:  30 
+portal: 119  nummightsee:  73 
+portal: 120  nummightsee:  30 
+portal: 121  nummightsee:  73 
+portal: 122  nummightsee:  30 
+portal: 123  nummightsee:  73 
+portal: 124  nummightsee:  30 
+portal: 125  nummightsee:  73 
+portal: 126  nummightsee:  30 
+portal: 127  nummightsee:  73 
+portal: 128  nummightsee: 128 
+portal: 129  nummightsee:  13 
+portal: 130  nummightsee:  30 
+portal: 131  nummightsee:  88 
+portal: 132  nummightsee:   6 
+portal: 133  nummightsee:  65 
+portal: 134  nummightsee:  85 
+portal: 135  nummightsee:  35 
+portal: 136  nummightsee:  85 
+portal: 137  nummightsee:  35 
+portal: 138  nummightsee:  85 
+portal: 139  nummightsee:  35 
+portal: 140  nummightsee:  85 
+portal: 141  nummightsee:  35 
+portal: 142  nummightsee:  85 
+portal: 143  nummightsee:  35 
+portal: 144  nummightsee:  85 
+portal: 145  nummightsee:  35 
+portal: 146  nummightsee:  92 
+portal: 147  nummightsee:  67 
+portal: 148  nummightsee: 135 
+portal: 149  nummightsee: 109 
+portal: 150  nummightsee: 135 
+portal: 151  nummightsee: 109 
+portal: 152  nummightsee: 133 
+portal: 153  nummightsee:  75 
+portal: 154  nummightsee: 133 
+portal: 155  nummightsee:  75 
+portal: 156  nummightsee: 134 
+portal: 157  nummightsee: 108 
+portal: 158  nummightsee:  42 
+portal: 159  nummightsee:  70 
+portal: 160  nummightsee:  77 
+portal: 161  nummightsee:  60 
+portal: 162  nummightsee:  92 
+portal: 163  nummightsee:  66 
+portal: 164  nummightsee: 134 
+portal: 165  nummightsee: 108 
+portal: 166  nummightsee: 134 
+portal: 167  nummightsee: 108 
+portal: 168  nummightsee: 132 
+portal: 169  nummightsee: 106 
+portal: 170  nummightsee:  40 
+portal: 171  nummightsee:  84 
+portal: 172  nummightsee:  37 
+portal: 173  nummightsee:  63 
+portal: 174  nummightsee:   6 
+portal: 175  nummightsee:  65 
+portal: 176  nummightsee: 130 
+portal: 177  nummightsee: 103 
+portal: 178  nummightsee: 130 
+portal: 179  nummightsee: 103 
+portal: 180  nummightsee:  40 
+portal: 181  nummightsee:  84 
+portal: 182  nummightsee:   6 
+portal: 183  nummightsee:  65 
+portal: 184  nummightsee: 130 
+portal: 185  nummightsee: 103 
+portal: 186  nummightsee: 130 
+portal: 187  nummightsee: 103 
+portal: 188  nummightsee: 124 
+portal: 189  nummightsee: 119 
+portal: 190  nummightsee: 108 
+portal: 191  nummightsee:  57 
+portal: 192  nummightsee: 111 
+portal: 193  nummightsee:  59 
+portal: 194  nummightsee:  92 
+portal: 195  nummightsee:  67 
+portal: 196  nummightsee: 124 
+portal: 197  nummightsee: 119 
+portal: 198  nummightsee:  43 
+portal: 199  nummightsee:  70 
+portal: 200  nummightsee:  42 
+portal: 201  nummightsee:  75 
+portal: 202  nummightsee:   6 
+portal: 203  nummightsee:  65 
+portal: 204  nummightsee: 119 
+portal: 205  nummightsee: 114 
+portal: 206  nummightsee: 108 
+portal: 207  nummightsee:  57 
+portal: 208  nummightsee: 111 
+portal: 209  nummightsee:  59 
+portal: 210  nummightsee:  92 
+portal: 211  nummightsee:  66 
+portal: 212  nummightsee:  92 
+portal: 213  nummightsee:  67 
+portal: 214  nummightsee:  92 
+portal: 215  nummightsee:  67 
+portal: 216  nummightsee:  43 
+portal: 217  nummightsee:  70 
+portal: 218  nummightsee:  43 
+portal: 219  nummightsee:  70 
+portal: 220  nummightsee:  43 
+portal: 221  nummightsee:  70 
+portal: 222  nummightsee:  42 
+portal: 223  nummightsee:  75 
+portal: 224  nummightsee:  42 
+portal: 225  nummightsee:  75 
+portal: 226  nummightsee:  42 
+portal: 227  nummightsee:  75 
+portal: 228  nummightsee:   6 
+portal: 229  nummightsee:  65 
+portal: 230  nummightsee: 127 
+portal: 231  nummightsee:  37 
+portal: 232  nummightsee: 127 
+portal: 233  nummightsee:  37 
+portal: 234  nummightsee:  80 
+portal: 235  nummightsee:  72 
+portal: 236  nummightsee:  80 
+portal: 237  nummightsee:  72 
+portal: 238  nummightsee:  80 
+portal: 239  nummightsee:  72 
+portal: 240  nummightsee:  80 
+portal: 241  nummightsee:  72 
+portal: 242  nummightsee:  80 
+portal: 243  nummightsee:  72 
+portal: 244  nummightsee:  80 
+portal: 245  nummightsee:  72 
+portal: 246  nummightsee:  80 
+portal: 247  nummightsee:  72 
+portal: 248  nummightsee:  80 
+portal: 249  nummightsee:  72 
+portal: 250  nummightsee: 127 
+portal: 251  nummightsee:  37 
+portal: 252  nummightsee: 127 
+portal: 253  nummightsee:  37 
+portal: 254  nummightsee:  57 
+portal: 255  nummightsee:  87 
+portal: 256  nummightsee:  95 
+portal: 257  nummightsee:  68 
+portal: 258  nummightsee:  95 
+portal: 259  nummightsee:  69 
+portal: 260  nummightsee:  95 
+portal: 261  nummightsee:  69 
+portal: 262  nummightsee:  55 
+portal: 263  nummightsee:  60 
+portal: 264  nummightsee: 117 
+portal: 265  nummightsee:  60 
+portal: 266  nummightsee:  81 
+portal: 267  nummightsee:  72 
+portal: 268  nummightsee:  55 
+portal: 269  nummightsee:  60 
+portal: 270  nummightsee:  80 
+portal: 271  nummightsee:  73 
+portal: 272  nummightsee:  64 
+portal: 273  nummightsee:  90 
+portal: 274  nummightsee:  57 
+portal: 275  nummightsee:  87 
+portal: 276  nummightsee:  78 
+portal: 277  nummightsee: 105 
+portal: 278  nummightsee:  43 
+portal: 279  nummightsee: 119 
+portal: 280  nummightsee:  57 
+portal: 281  nummightsee:  87 
+portal: 282  nummightsee:  78 
+portal: 283  nummightsee: 105 
+portal: 284  nummightsee:  64 
+portal: 285  nummightsee:  90 
+portal: 286  nummightsee:  57 
+portal: 287  nummightsee:  87 
+portal: 288  nummightsee:  47 
+portal: 289  nummightsee:  70 
+portal: 290  nummightsee:  47 
+portal: 291  nummightsee:  70 
+portal: 292  nummightsee:  47 
+portal: 293  nummightsee:  69 
+portal: 294  nummightsee:  57 
+portal: 295  nummightsee:  87 
+portal: 296  nummightsee:  30 
+portal: 297  nummightsee:  36 
+portal: 298  nummightsee:   2 
+portal: 299  nummightsee:  58 
+portal: 300  nummightsee:  57 
+portal: 301  nummightsee:  72 
+portal: 302  nummightsee:  57 
+portal: 303  nummightsee:  86 
+portal: 304  nummightsee:  67 
+portal: 305  nummightsee:  90 
+portal: 306  nummightsee:  35 
+portal: 307  nummightsee:  36 
+portal: 308  nummightsee:  35 
+portal: 309  nummightsee:  36 
+portal: 310  nummightsee:  35 
+portal: 311  nummightsee:  36 
+portal: 312  nummightsee:  65 
+portal: 313  nummightsee: 103 
+portal: 314  nummightsee: 130 
+portal: 315  nummightsee:   1 
+portal: 316  nummightsee: 130 
+portal: 317  nummightsee:   1 
+portal: 318  nummightsee: 130 
+portal: 319  nummightsee:   1 
+portal: 320  nummightsee: 130 
+portal: 321  nummightsee:   1 
+portal: 322  nummightsee:  35 
+portal: 323  nummightsee:  36 
+portal: 324  nummightsee:  35 
+portal: 325  nummightsee:  36 
+portal: 326  nummightsee:  35 
+portal: 327  nummightsee:  36 
+portal: 328  nummightsee:  54 
+portal: 329  nummightsee:  93 
+portal: 330  nummightsee:  55 
+portal: 331  nummightsee: 114 
+portal: 332  nummightsee: 131 
+portal: 333  nummightsee:   1 
+portal: 334  nummightsee:   4 
+portal: 335  nummightsee: 133 
+portal: 336  nummightsee:   4 
+portal: 337  nummightsee: 133 
+portal: 338  nummightsee: 127 
+portal: 339  nummightsee:  10 
+portal: 340  nummightsee: 130 
+portal: 341  nummightsee:  10 
+portal: 342  nummightsee: 127 
+portal: 343  nummightsee:  10 
+portal: 344  nummightsee: 127 
+portal: 345  nummightsee:  10 
+portal: 346  nummightsee:  35 
+portal: 347  nummightsee:  87 
+portal: 348  nummightsee:  35 
+portal: 349  nummightsee:  78 
+portal: 350  nummightsee:  35 
+portal: 351  nummightsee:  78 
+portal: 352  nummightsee:   1 
+portal: 353  nummightsee: 122 
+portal: 354  nummightsee:  20 
+portal: 355  nummightsee: 133 
+portal: 356  nummightsee:  19 
+portal: 357  nummightsee: 132 
+portal: 358  nummightsee:  19 
+portal: 359  nummightsee: 132 
+portal: 360  nummightsee:  20 
+portal: 361  nummightsee: 132 
+portal: 362  nummightsee:  12 
+portal: 363  nummightsee: 142 
+portal: 364  nummightsee: 141 
+portal: 365  nummightsee:  13 
+portal: 366  nummightsee: 136 
+portal: 367  nummightsee:  17 
+portal: 368  nummightsee: 141 
+portal: 369  nummightsee:   4 
+portal: 370  nummightsee: 136 
+portal: 371  nummightsee:  18 
+portal: 372  nummightsee: 136 
+portal: 373  nummightsee:  19 
+portal: 374  nummightsee:  17 
+portal: 375  nummightsee: 119 
+portal: 376  nummightsee:  17 
+portal: 377  nummightsee: 118 
+portal: 378  nummightsee:  17 
+portal: 379  nummightsee: 118 
+portal: 380  nummightsee:  17 
+portal: 381  nummightsee: 120 
+portal: 382  nummightsee:  17 
+portal: 383  nummightsee: 119 
+portal: 384  nummightsee:  17 
+portal: 385  nummightsee: 120 
+portal: 386  nummightsee:  17 
+portal: 387  nummightsee: 120 
+portal: 388  nummightsee:  17 
+portal: 389  nummightsee: 120 
+portal: 390  nummightsee:  17 
+portal: 391  nummightsee: 120 
+portal: 392  nummightsee: 134 
+portal: 393  nummightsee:  23 
+portal: 394  nummightsee: 134 
+portal: 395  nummightsee:  23 
+portal: 396  nummightsee:  45 
+portal: 397  nummightsee:  66 
+portal: 398  nummightsee: 134 
+portal: 399  nummightsee:  42 
+portal: 400  nummightsee: 136 
+portal: 401  nummightsee:  42 
+portal: 402  nummightsee: 136 
+portal: 403  nummightsee:  42 
+portal: 404  nummightsee: 136 
+portal: 405  nummightsee:  42 
+portal: 406  nummightsee:  50 
+portal: 407  nummightsee:  61 
+portal: 408  nummightsee:  21 
+portal: 409  nummightsee: 136 
+portal: 410  nummightsee:  21 
+portal: 411  nummightsee: 135 
+portal: 412  nummightsee:  48 
+portal: 413  nummightsee: 106 
+portal: 414  nummightsee:  48 
+portal: 415  nummightsee: 105 
+portal: 416  nummightsee: 134 
+portal: 417  nummightsee:  53 
+portal: 418  nummightsee:  44 
+portal: 419  nummightsee:  66 
+portal: 420  nummightsee:   1 
+portal: 421  nummightsee: 146 
+portal: 422  nummightsee:   1 
+portal: 423  nummightsee: 146 
+portal: 424  nummightsee:   1 
+portal: 425  nummightsee: 146 
+portal: 426  nummightsee:   1 
+portal: 427  nummightsee: 146 
+portal: 428  nummightsee:  43 
+portal: 429  nummightsee:  69 
+portal: 430  nummightsee:  43 
+portal: 431  nummightsee:  69 
+portal: 432  nummightsee:  43 
+portal: 433  nummightsee:  69 
+portal: 434  nummightsee:  12 
+portal: 435  nummightsee: 112 
+portal: 436  nummightsee:   4 
+portal: 437  nummightsee:  97 
+portal: 438  nummightsee:  24 
+portal: 439  nummightsee:  96 
+portal: 440  nummightsee: 144 
+portal: 441  nummightsee:  30 
+portal: 442  nummightsee: 144 
+portal: 443  nummightsee:  30 
+portal: 444  nummightsee: 137 
+portal: 445  nummightsee:  32 
+portal: 446  nummightsee: 130 
+portal: 447  nummightsee:  35 
+portal: 448  nummightsee: 132 
+portal: 449  nummightsee:  37 
+portal: 450  nummightsee:  32 
+portal: 451  nummightsee:  82 
+portal: 452  nummightsee: 139 
+portal: 453  nummightsee:  35 
+portal: 454  nummightsee: 139 
+portal: 455  nummightsee:  35 
+portal: 456  nummightsee:  29 
+portal: 457  nummightsee:  94 
+portal: 458  nummightsee:  24 
+portal: 459  nummightsee:  96 
+portal: 460  nummightsee: 139 
+portal: 461  nummightsee:  35 
+portal: 462  nummightsee: 139 
+portal: 463  nummightsee:  35 
+portal: 464  nummightsee:  33 
+portal: 465  nummightsee:  80 
+portal: 466  nummightsee:  33 
+portal: 467  nummightsee:  89 
+portal: 468  nummightsee:   3 
+portal: 469  nummightsee: 125 
+portal: 470  nummightsee:  31 
+portal: 471  nummightsee:  77 
+portal: 472  nummightsee:  30 
+portal: 473  nummightsee:  92 
+portal: 474  nummightsee: 135 
+portal: 475  nummightsee:  39 
+portal: 476  nummightsee:  30 
+portal: 477  nummightsee:  92 
+portal: 478  nummightsee:  27 
+portal: 479  nummightsee:  95 
+portal: 480  nummightsee: 135 
+portal: 481  nummightsee:  39 
+portal: 482  nummightsee:  27 
+portal: 483  nummightsee:  95 
+portal: 484  nummightsee:  24 
+portal: 485  nummightsee:  96 
+portal: 486  nummightsee: 118 
+portal: 487  nummightsee:   1 
+portal: 488  nummightsee:  23 
+portal: 489  nummightsee: 106 
+portal: 490  nummightsee:  89 
+portal: 491  nummightsee:  16 
+portal: 492  nummightsee:  89 
+portal: 493  nummightsee:  16 
+portal: 494  nummightsee:  89 
+portal: 495  nummightsee:  16 
+portal: 496  nummightsee:  89 
+portal: 497  nummightsee:  16 
+portal: 498  nummightsee:  90 
+portal: 499  nummightsee:  11 
+portal: 500  nummightsee:  90 
+portal: 501  nummightsee:  11 
+portal: 502  nummightsee:  90 
+portal: 503  nummightsee:  11 
+portal: 504  nummightsee:  90 
+portal: 505  nummightsee:  11 
+portal: 506  nummightsee:  85 
+portal: 507  nummightsee:  23 
+portal: 508  nummightsee:  86 
+portal: 509  nummightsee:  23 
+portal: 510  nummightsee:  86 
+portal: 511  nummightsee:  24 
+portal: 512  nummightsee:   5 
+portal: 513  nummightsee: 115 
+portal: 514  nummightsee:   3 
+portal: 515  nummightsee: 111 
+portal: 516  nummightsee:   3 
+portal: 517  nummightsee: 111 
+portal: 518  nummightsee: 115 
+portal: 519  nummightsee:  14 
+portal: 520  nummightsee: 116 
+portal: 521  nummightsee:  12 
+portal: 522  nummightsee:  91 
+portal: 523  nummightsee:  16 
+portal: 524  nummightsee:   6 
+portal: 525  nummightsee: 109 
+portal: 526  nummightsee:   5 
+portal: 527  nummightsee: 111 
+portal: 528  nummightsee:   3 
+portal: 529  nummightsee: 111 
+portal: 530  nummightsee:   3 
+portal: 531  nummightsee: 111 
+portal: 532  nummightsee:  90 
+portal: 533  nummightsee:  17 
+portal: 534  nummightsee: 107 
+portal: 535  nummightsee:   2 
+portal: 536  nummightsee: 117 
+portal: 537  nummightsee:   2 
+portal: 538  nummightsee: 107 
+portal: 539  nummightsee:   2 
+portal: 540  nummightsee: 113 
+portal: 541  nummightsee:   1 
+portal: 542  nummightsee: 119 
+portal: 543  nummightsee:   1 
+portal: 544  nummightsee: 113 
+portal: 545  nummightsee:   1 
+portal: 546  nummightsee:  87 
+portal: 547  nummightsee:  32 
+portal: 548  nummightsee:  87 
+portal: 549  nummightsee:  32 
+portal: 550  nummightsee:  13 
+portal: 551  nummightsee: 106 
+portal: 552  nummightsee:  82 
+portal: 553  nummightsee:  34 
+portal: 554  nummightsee:  94 
+portal: 555  nummightsee:  24 
+portal: 556  nummightsee:  88 
+portal: 557  nummightsee:  32 
+portal: 558  nummightsee:  88 
+portal: 559  nummightsee:  32 
+portal: 560  nummightsee:  83 
+portal: 561  nummightsee:  34 
+portal: 562  nummightsee:  86 
+portal: 563  nummightsee:  31 
+portal: 564  nummightsee:  87 
+portal: 565  nummightsee:  31 
+portal: 566  nummightsee:  87 
+portal: 567  nummightsee:  31 
+portal: 568  nummightsee:  86 
+portal: 569  nummightsee:  31 
+portal: 570  nummightsee:  82 
+portal: 571  nummightsee:  33 
+portal: 572  nummightsee:  80 
+portal: 573  nummightsee:  33 
+portal: 574  nummightsee:  82 
+portal: 575  nummightsee:  35 
+portal: 576  nummightsee:  29 
+portal: 577  nummightsee: 113 
+portal: 578  nummightsee:   8 
+portal: 579  nummightsee: 107 
+portal: 580  nummightsee:  83 
+portal: 581  nummightsee:  34 
+portal: 582  nummightsee:  83 
+portal: 583  nummightsee:  39 
+portal: 584  nummightsee:  10 
+portal: 585  nummightsee: 106 
+portal: 586  nummightsee:  83 
+portal: 587  nummightsee:  39 
+portal: 588  nummightsee:   8 
+portal: 589  nummightsee: 108 
+portal: 590  nummightsee:  81 
+portal: 591  nummightsee:  38 
+portal: 592  nummightsee:  80 
+portal: 593  nummightsee:  34 
+portal: 594  nummightsee:  81 
+portal: 595  nummightsee:  38 
+portal: 596  nummightsee:  81 
+portal: 597  nummightsee:  33 
+portal: 598  nummightsee:  80 
+portal: 599  nummightsee:  33 
+portal: 600  nummightsee:  80 
+portal: 601  nummightsee:  34 
+portal: 602  nummightsee:  82 
+portal: 603  nummightsee:  35 
+portal: 604  nummightsee:  82 
+portal: 605  nummightsee:  35 
+portal: 606  nummightsee:  80 
+portal: 607  nummightsee:  34 
+portal: 608  nummightsee:  80 
+portal: 609  nummightsee:  34 
+portal: 610  nummightsee:  82 
+portal: 611  nummightsee:  35 
+portal: 612  nummightsee:  71 
+portal: 613  nummightsee: 103 
+portal: 614  nummightsee:  74 
+portal: 615  nummightsee: 106 
+portal: 616  nummightsee:  78 
+portal: 617  nummightsee:  39 
+portal: 618  nummightsee:  11 
+portal: 619  nummightsee: 106 
+portal: 620  nummightsee:  78 
+portal: 621  nummightsee:  39 
+portal: 622  nummightsee:   8 
+portal: 623  nummightsee: 108 
+portal: 624  nummightsee:  76 
+portal: 625  nummightsee:  38 
+portal: 626  nummightsee:  76 
+portal: 627  nummightsee:  38 
+portal: 628  nummightsee:   4 
+portal: 629  nummightsee:  43 
+portal: 630  nummightsee:   3 
+portal: 631  nummightsee: 113 
+portal: 632  nummightsee:   3 
+portal: 633  nummightsee:   2 
+portal: 634  nummightsee:   2 
+portal: 635  nummightsee: 112 
+portal: 636  nummightsee:   3 
+portal: 637  nummightsee:   2 
+portal: 638  nummightsee:  20 
+portal: 639  nummightsee:  71 
+portal: 640  nummightsee:  21 
+portal: 641  nummightsee:  71 
+portal: 642  nummightsee:  22 
+portal: 643  nummightsee:  83 
+portal: 644  nummightsee:  22 
+portal: 645  nummightsee:  96 
+portal: 646  nummightsee:  22 
+portal: 647  nummightsee:  48 
+portal: 648  nummightsee:  22 
+portal: 649  nummightsee:  84 
+portal: 650  nummightsee:  22 
+portal: 651  nummightsee:  48 
+portal: 652  nummightsee:   1 
+portal: 653  nummightsee:  90 
+portal: 654  nummightsee:  63 
+portal: 655  nummightsee:  18 
+portal: 656  nummightsee:  63 
+portal: 657  nummightsee:  18 
+portal: 658  nummightsee:  26 
+portal: 659  nummightsee:  79 
+portal: 660  nummightsee:  47 
+portal: 661  nummightsee:  31 
+portal: 662  nummightsee:  47 
+portal: 663  nummightsee:  31 
+portal: 664  nummightsee:  95 
+portal: 665  nummightsee:  39 
+portal: 666  nummightsee:  59 
+portal: 667  nummightsee:  35 
+portal: 668  nummightsee:  53 
+portal: 669  nummightsee:  29 
+portal: 670  nummightsee:   1 
+portal: 671  nummightsee:  50 
+portal: 672  nummightsee:   1 
+portal: 673  nummightsee:  50 
+portal: 674  nummightsee:   1 
+portal: 675  nummightsee:  50 
+portal: 676  nummightsee:   1 
+portal: 677  nummightsee:  50 
+portal: 678  nummightsee:  26 
+portal: 679  nummightsee:  91 
+portal: 680  nummightsee:  11 
+portal: 681  nummightsee:  49 
+portal: 682  nummightsee:  11 
+portal: 683  nummightsee:  49 
+portal: 684  nummightsee:  11 
+portal: 685  nummightsee:  49 
+portal: 686  nummightsee:  46 
+portal: 687  nummightsee:  15 
+portal: 688  nummightsee:  46 
+portal: 689  nummightsee:  39 
+portal: 690  nummightsee:  46 
+portal: 691  nummightsee:  39 
+portal: 692  nummightsee:  46 
+portal: 693  nummightsee:  15 
+portal: 694  nummightsee:  38 
+portal: 695  nummightsee:  34 
+portal: 696  nummightsee:  38 
+portal: 697  nummightsee:  38 
+portal: 698  nummightsee:  38 
+portal: 699  nummightsee:  38 
+portal: 700  nummightsee:  38 
+portal: 701  nummightsee:  34 
+portal: 702  nummightsee:  46 
+portal: 703  nummightsee:  15 
+portal: 704  nummightsee:  40 
+portal: 705  nummightsee:  45 
+portal: 706  nummightsee:  43 
+portal: 707  nummightsee:  46 
+portal: 708  nummightsee:   2 
+portal: 709  nummightsee:  52 
+portal: 710  nummightsee:  46 
+portal: 711  nummightsee:  15 
+portal: 712  nummightsee:   5 
+portal: 713  nummightsee:  50 
+portal: 714  nummightsee:   5 
+portal: 715  nummightsee:  50 
+portal: 716  nummightsee:  36 
+portal: 717  nummightsee:  50 
+portal: 718  nummightsee:   2 
+portal: 719  nummightsee:  52 
+portal: 720  nummightsee:   2 
+portal: 721  nummightsee:  52 
+portal: 722  nummightsee:  26 
+portal: 723  nummightsee:  43 
+portal: 724  nummightsee:  16 
+portal: 725  nummightsee:  92 
+portal: 726  nummightsee:   1 
+portal: 727  nummightsee:  92 
+portal: 728  nummightsee:  14 
+portal: 729  nummightsee:  80 
+portal: 730  nummightsee:  14 
+portal: 731  nummightsee:  80 
+portal: 732  nummightsee:  16 
+portal: 733  nummightsee:  80 
+portal: 734  nummightsee:  18 
+portal: 735  nummightsee:  79 
+portal: 736  nummightsee:  89 
+portal: 737  nummightsee:  26 
+portal: 738  nummightsee:  88 
+portal: 739  nummightsee:  26 
+portal: 740  nummightsee:  18 
+portal: 741  nummightsee:  78 
+ (0.46 seconds)
+LeafThread:
+portal:  19  mightsee:   1  cansee:   1
+portal: 315  mightsee:   1  cansee:   1
+portal: 317  mightsee:   1  cansee:   1
+portal: 319  mightsee:   1  cansee:   1
+portal: 321  mightsee:   1  cansee:   1
+portal: 333  mightsee:   1  cansee:   1
+portal: 352  mightsee:   1  cansee:   1
+portal: 420  mightsee:   1  cansee:   1
+portal: 422  mightsee:   1  cansee:   1
+portal: 424  mightsee:   1  cansee:   1
+portal: 426  mightsee:   1  cansee:   1
+portal: 487  mightsee:   1  cansee:   1
+portal: 541  mightsee:   1  cansee:   1
+portal: 543  mightsee:   1  cansee:   1
+portal: 545  mightsee:   1  cansee:   1
+portal: 652  mightsee:   1  cansee:   1
+portal: 670  mightsee:   1  cansee:   1
+portal: 672  mightsee:   1  cansee:   1
+portal: 674  mightsee:   1  cansee:   1
+portal: 676  mightsee:   1  cansee:   1
+portal: 726  mightsee:   1  cansee:   1
+portal:   3  mightsee:   2  cansee:   2
+portal:  23  mightsee:   2  cansee:   2
+portal: 298  mightsee:   2  cansee:   2
+portal: 535  mightsee:   2  cansee:   2
+portal: 537  mightsee:   2  cansee:   2
+portal: 539  mightsee:   2  cansee:   2
+portal: 633  mightsee:   2  cansee:   2
+portal: 634  mightsee:   2  cansee:   2
+portal: 637  mightsee:   2  cansee:   2
+portal: 708  mightsee:   2  cansee:   2
+portal: 718  mightsee:   2  cansee:   2
+portal: 720  mightsee:   2  cansee:   2
+portal: 468  mightsee:   3  cansee:   3
+portal: 514  mightsee:   3  cansee:   3
+portal: 516  mightsee:   3  cansee:   3
+portal: 528  mightsee:   3  cansee:   3
+portal: 530  mightsee:   3  cansee:   3
+portal: 630  mightsee:   3  cansee:   3
+portal: 632  mightsee:   3  cansee:   3
+portal: 636  mightsee:   3  cansee:   3
+portal: 334  mightsee:   4  cansee:   4
+portal: 336  mightsee:   4  cansee:   4
+portal: 369  mightsee:   4  cansee:   4
+portal: 436  mightsee:   4  cansee:   4
+portal: 628  mightsee:   4  cansee:   4
+portal: 512  mightsee:   5  cansee:   5
+portal: 526  mightsee:   5  cansee:   5
+portal: 712  mightsee:   5  cansee:   5
+portal: 714  mightsee:   5  cansee:   5
+portal: 132  mightsee:   6  cansee:   6
+portal: 174  mightsee:   6  cansee:   6
+portal: 182  mightsee:   6  cansee:   6
+portal: 202  mightsee:   6  cansee:   6
+portal: 228  mightsee:   6  cansee:   6
+portal: 524  mightsee:   6  cansee:   6
+portal:  11  mightsee:   7  cansee:   7
+portal:  13  mightsee:   7  cansee:   7
+portal:  15  mightsee:   7  cansee:   7
+portal:  17  mightsee:   7  cansee:   7
+portal:  63  mightsee:   8  cansee:   8
+portal:  65  mightsee:   8  cansee:   8
+portal:  67  mightsee:   8  cansee:   8
+portal: 578  mightsee:   8  cansee:   8
+portal: 588  mightsee:   8  cansee:   8
+portal: 622  mightsee:   8  cansee:   8
+portal: 339  mightsee:  10  cansee:  10
+portal: 341  mightsee:  10  cansee:  10
+portal: 343  mightsee:  10  cansee:  10
+portal: 345  mightsee:  10  cansee:  10
+portal: 584  mightsee:  10  cansee:  10
+portal: 499  mightsee:  11  cansee:   3
+portal: 501  mightsee:  11  cansee:   3
+portal: 503  mightsee:  11  cansee:   3
+portal: 505  mightsee:  11  cansee:   3
+portal: 618  mightsee:  11  cansee:  11
+portal: 680  mightsee:  11  cansee:  11
+portal: 682  mightsee:  11  cansee:  11
+portal: 684  mightsee:  11  cansee:  11
+portal:  71  mightsee:  12  cansee:  12
+portal:  73  mightsee:  12  cansee:  12
+portal: 362  mightsee:  12  cansee:  12
+portal: 434  mightsee:  12  cansee:  12
+portal: 521  mightsee:  12  cansee:  12
+portal: 129  mightsee:  13  cansee:  13
+portal: 365  mightsee:  13  cansee:  13
+portal:  49  mightsee:  14  cansee:   3
+portal: 550  mightsee:  13  cansee:  13
+portal:  51  mightsee:  14  cansee:   3
+portal:  53  mightsee:  14  cansee:   3
+portal:  55  mightsee:  14  cansee:   3
+portal: 519  mightsee:  14  cansee:  14
+portal: 728  mightsee:  14  cansee:  10
+portal: 730  mightsee:  14  cansee:  12
+portal: 687  mightsee:  15  cansee:  15
+portal: 693  mightsee:  15  cansee:  15
+portal: 703  mightsee:  15  cansee:  11
+portal: 711  mightsee:  15  cansee:  11
+portal:  41  mightsee:  16  cansee:   7
+portal:  43  mightsee:  16  cansee:   7
+portal:  45  mightsee:  16  cansee:   7
+portal:  47  mightsee:  16  cansee:   7
+portal:  75  mightsee:  16  cansee:  16
+portal: 491  mightsee:  16  cansee:  13
+portal: 493  mightsee:  16  cansee:  13
+portal: 495  mightsee:  16  cansee:  13
+portal: 497  mightsee:  16  cansee:  13
+portal: 523  mightsee:  16  cansee:  16
+portal: 724  mightsee:  16  cansee:  13
+portal: 732  mightsee:  16  cansee:  14
+portal:  81  mightsee:  17  cansee:   8
+portal: 367  mightsee:  17  cansee:   9
+portal: 374  mightsee:  17  cansee:  17
+portal: 376  mightsee:  17  cansee:  17
+portal: 378  mightsee:  17  cansee:  17
+portal: 380  mightsee:  17  cansee:  17
+portal: 382  mightsee:  17  cansee:  17
+portal: 384  mightsee:  17  cansee:  17
+portal: 386  mightsee:  17  cansee:  17
+portal: 388  mightsee:  17  cansee:  17
+portal: 533  mightsee:  17  cansee:  11
+portal: 371  mightsee:  18  cansee:  10
+portal: 390  mightsee:  17  cansee:  15
+portal: 655  mightsee:  18  cansee:  16
+portal: 734  mightsee:  18  cansee:  18
+portal: 740  mightsee:  18  cansee:  18
+portal:  21  mightsee:  19  cansee:  11
+portal: 657  mightsee:  18  cansee:  16
+portal:  25  mightsee:  19  cansee:  11
+portal:  27  mightsee:  19  cansee:  11
+portal:  31  mightsee:  19  cansee:  15
+portal:  37  mightsee:  19  cansee:  19
+portal:  91  mightsee:  19  cansee:   9
+portal: 107  mightsee:  19  cansee:  14
+portal: 373  mightsee:  19  cansee:  19
+portal: 356  mightsee:  19  cansee:  19
+portal: 358  mightsee:  19  cansee:  19
+portal:  87  mightsee:  20  cansee:  11
+portal:  57  mightsee:  20  cansee:  15
+portal:  93  mightsee:  20  cansee:  11
+portal:  95  mightsee:  20  cansee:  14
+portal:  97  mightsee:  20  cansee:  15
+portal:  99  mightsee:  20  cansee:  15
+portal: 101  mightsee:  20  cansee:  15
+portal: 103  mightsee:  20  cansee:  15
+portal: 105  mightsee:  20  cansee:  15
+portal: 109  mightsee:  20  cansee:  15
+portal: 354  mightsee:  20  cansee:  20
+portal: 360  mightsee:  20  cansee:  20
+portal: 638  mightsee:  20  cansee:  20
+portal: 408  mightsee:  21  cansee:  21
+portal: 410  mightsee:  21  cansee:  21
+portal: 640  mightsee:  21  cansee:  21
+portal: 642  mightsee:  22  cansee:  22
+portal: 644  mightsee:  22  cansee:  22
+portal: 646  mightsee:  22  cansee:  22
+portal: 648  mightsee:  22  cansee:  22
+portal: 650  mightsee:  22  cansee:  22
+portal: 393  mightsee:  23  cansee:  15
+portal: 395  mightsee:  23  cansee:  15
+portal: 488  mightsee:  23  cansee:  22
+portal: 507  mightsee:  23  cansee:  15
+portal: 509  mightsee:  23  cansee:  15
+portal:  89  mightsee:  24  cansee:  14
+portal: 438  mightsee:  24  cansee:  24
+portal: 458  mightsee:  24  cansee:  24
+portal: 484  mightsee:  24  cansee:  24
+portal: 511  mightsee:  24  cansee:  15
+portal:  85  mightsee:  25  cansee:  16
+portal: 555  mightsee:  24  cansee:  21
+portal: 658  mightsee:  26  cansee:  24
+portal: 737  mightsee:  26  cansee:  25
+portal: 739  mightsee:  26  cansee:  25
+portal: 678  mightsee:  26  cansee:  24
+portal: 482  mightsee:  27  cansee:  27
+portal: 478  mightsee:  27  cansee:  27
+portal: 722  mightsee:  26  cansee:  23
+portal:   0  mightsee:  29  cansee:  27
+portal: 456  mightsee:  29  cansee:  29
+portal: 576  mightsee:  29  cansee:  20
+portal:   4  mightsee:  30  cansee:  21
+portal: 669  mightsee:  29  cansee:  27
+portal:   8  mightsee:  30  cansee:  21
+portal:   6  mightsee:  30  cansee:  28
+portal: 110  mightsee:  30  cansee:  15
+portal: 118  mightsee:  30  cansee:  21
+portal: 120  mightsee:  30  cansee:  21
+portal: 114  mightsee:  30  cansee:  21
+portal: 112  mightsee:  30  cansee:  21
+portal: 124  mightsee:  30  cansee:  21
+portal: 122  mightsee:  30  cansee:  21
+portal: 116  mightsee:  30  cansee:  27
+portal: 126  mightsee:  30  cansee:  21
+portal: 441  mightsee:  30  cansee:  30
+portal: 443  mightsee:  30  cansee:  30
+portal: 472  mightsee:  30  cansee:  30
+portal: 476  mightsee:  30  cansee:  30
+portal: 130  mightsee:  30  cansee:  26
+portal: 296  mightsee:  30  cansee:  26
+portal:  60  mightsee:  31  cansee:  15
+portal:  68  mightsee:  31  cansee:  15
+portal:  78  mightsee:  31  cansee:  15
+portal: 470  mightsee:  31  cansee:  27
+portal: 563  mightsee:  31  cansee:  12
+portal: 565  mightsee:  31  cansee:  22
+portal: 569  mightsee:  31  cansee:  13
+portal: 567  mightsee:  31  cansee:  22
+portal: 547  mightsee:  32  cansee:  22
+portal: 445  mightsee:  32  cansee:  32
+portal: 549  mightsee:  32  cansee:  22
+portal: 557  mightsee:  32  cansee:  22
+portal: 559  mightsee:  32  cansee:  22
+portal: 450  mightsee:  32  cansee:  32
+portal: 661  mightsee:  31  cansee:  29
+portal: 663  mightsee:  31  cansee:  29
+portal: 464  mightsee:  33  cansee:  33
+portal: 571  mightsee:  33  cansee:  24
+portal: 597  mightsee:  33  cansee:  15
+portal: 466  mightsee:  33  cansee:  33
+portal: 573  mightsee:  33  cansee:  15
+portal: 599  mightsee:  33  cansee:  15
+portal:  76  mightsee:  34  cansee:  18
+portal: 553  mightsee:  34  cansee:  24
+portal: 561  mightsee:  34  cansee:  24
+portal: 581  mightsee:  34  cansee:  24
+portal: 593  mightsee:  34  cansee:  16
+portal: 601  mightsee:  34  cansee:  16
+portal: 607  mightsee:  34  cansee:  16
+portal: 609  mightsee:  34  cansee:  16
+portal: 135  mightsee:  35  cansee:  29
+portal: 139  mightsee:  35  cansee:  29
+portal: 141  mightsee:  35  cansee:  29
+portal: 145  mightsee:  35  cansee:  29
+portal: 137  mightsee:  35  cansee:  29
+portal: 143  mightsee:  35  cansee:  29
+portal: 695  mightsee:  34  cansee:  33
+portal: 306  mightsee:  35  cansee:  35
+portal: 308  mightsee:  35  cansee:  35
+portal: 310  mightsee:  35  cansee:  35
+portal: 322  mightsee:  35  cansee:  35
+portal: 324  mightsee:  35  cansee:  35
+portal: 701  mightsee:  34  cansee:  33
+portal: 326  mightsee:  35  cansee:  35
+portal: 346  mightsee:  35  cansee:  35
+portal: 348  mightsee:  35  cansee:  35
+portal: 350  mightsee:  35  cansee:  35
+portal: 447  mightsee:  35  cansee:  35
+portal: 453  mightsee:  35  cansee:  35
+portal: 455  mightsee:  35  cansee:  35
+portal: 461  mightsee:  35  cansee:  35
+portal: 463  mightsee:  35  cansee:  35
+portal: 575  mightsee:  35  cansee:  25
+portal: 603  mightsee:  35  cansee:  25
+portal: 605  mightsee:  35  cansee:  26
+portal: 611  mightsee:  35  cansee:  25
+portal: 667  mightsee:  35  cansee:  33
+portal: 297  mightsee:  36  cansee:  23
+portal: 307  mightsee:  36  cansee:  30
+portal: 309  mightsee:  36  cansee:  30
+portal: 311  mightsee:  36  cansee:  30
+portal: 325  mightsee:  36  cansee:  31
+portal: 323  mightsee:  36  cansee:  31
+portal: 327  mightsee:  36  cansee:  31
+portal: 716  mightsee:  36  cansee:  32
+portal:  59  mightsee:  37  cansee:  21
+portal:  39  mightsee:  37  cansee:  20
+portal: 172  mightsee:  37  cansee:  34
+portal: 231  mightsee:  37  cansee:  26
+portal: 233  mightsee:  37  cansee:  25
+portal: 251  mightsee:  37  cansee:  28
+portal: 253  mightsee:  37  cansee:  28
+portal: 449  mightsee:  37  cansee:  37
+portal: 591  mightsee:  38  cansee:  18
+portal: 595  mightsee:  38  cansee:  20
+portal: 625  mightsee:  38  cansee:  23
+portal: 627  mightsee:  38  cansee:  23
+portal: 694  mightsee:  38  cansee:  35
+portal: 696  mightsee:  38  cansee:  35
+portal: 697  mightsee:  38  cansee:  33
+portal: 698  mightsee:  38  cansee:  35
+portal: 617  mightsee:  39  cansee:  29
+portal: 583  mightsee:  39  cansee:  29
+portal: 587  mightsee:  39  cansee:  30
+portal: 475  mightsee:  39  cansee:  39
+portal: 481  mightsee:  39  cansee:  39
+portal: 699  mightsee:  38  cansee:  33
+portal: 700  mightsee:  38  cansee:  35
+portal: 621  mightsee:  39  cansee:  29
+portal: 665  mightsee:  39  cansee:  39
+portal: 704  mightsee:  40  cansee:  36
+portal: 170  mightsee:  40  cansee:  34
+portal: 180  mightsee:  40  cansee:  34
+portal: 689  mightsee:  39  cansee:  37
+portal: 200  mightsee:  42  cansee:  36
+portal: 222  mightsee:  42  cansee:  36
+portal: 158  mightsee:  42  cansee:  33
+portal: 224  mightsee:  42  cansee:  36
+portal: 691  mightsee:  39  cansee:  37
+portal: 226  mightsee:  42  cansee:  36
+portal: 399  mightsee:  42  cansee:  38
+portal: 401  mightsee:  42  cansee:  38
+portal: 403  mightsee:  42  cansee:  38
+portal: 405  mightsee:  42  cansee:  38
+portal: 198  mightsee:  43  cansee:  10
+portal: 216  mightsee:  43  cansee:   9
+portal: 218  mightsee:  43  cansee:   8
+portal: 220  mightsee:  43  cansee:   9
+portal: 278  mightsee:  43  cansee:  39
+portal: 428  mightsee:  43  cansee:  11
+portal: 430  mightsee:  43  cansee:  14
+portal: 432  mightsee:  43  cansee:  26
+portal: 629  mightsee:  43  cansee:  17
+portal: 706  mightsee:  43  cansee:  36
+portal: 418  mightsee:  44  cansee:  28
+portal: 396  mightsee:  45  cansee:  28
+portal: 723  mightsee:  43  cansee:  42
+portal: 705  mightsee:  45  cansee:  43
+portal: 688  mightsee:  46  cansee:  38
+portal: 690  mightsee:  46  cansee:  42
+portal: 686  mightsee:  46  cansee:  42
+portal: 702  mightsee:  46  cansee:  42
+portal: 692  mightsee:  46  cansee:  42
+portal: 707  mightsee:  46  cansee:  43
+portal: 288  mightsee:  47  cansee:  11
+portal: 710  mightsee:  46  cansee:  42
+portal: 290  mightsee:  47  cansee:  17
+portal: 292  mightsee:  47  cansee:  33
+portal: 660  mightsee:  47  cansee:  43
+portal: 662  mightsee:  47  cansee:  43
+portal: 412  mightsee:  48  cansee:  32
+portal: 414  mightsee:  48  cansee:  32
+portal: 406  mightsee:  50  cansee:  34
+portal: 647  mightsee:  48  cansee:  42
+portal: 671  mightsee:  50  cansee:  43
+portal: 673  mightsee:  50  cansee:  43
+portal: 685  mightsee:  49  cansee:  44
+portal: 675  mightsee:  50  cansee:  43
+portal: 681  mightsee:  49  cansee:  45
+portal: 683  mightsee:  49  cansee:  44
+portal: 677  mightsee:  50  cansee:  43
+portal: 651  mightsee:  48  cansee:  42
+portal: 713  mightsee:  50  cansee:  46
+portal: 715  mightsee:  50  cansee:  46
+portal: 717  mightsee:  50  cansee:  48
+portal: 709  mightsee:  52  cansee:  48
+portal: 719  mightsee:  52  cansee:  48
+portal: 721  mightsee:  52  cansee:  48
+portal: 417  mightsee:  53  cansee:  47
+portal: 668  mightsee:  53  cansee:  49
+portal:  82  mightsee:  54  cansee:  12
+portal: 262  mightsee:  55  cansee:  46
+portal: 328  mightsee:  54  cansee:  53
+portal: 330  mightsee:  55  cansee:  55
+portal: 268  mightsee:  55  cansee:  31
+portal: 191  mightsee:  57  cansee:  38
+portal: 207  mightsee:  57  cansee:  38
+portal: 254  mightsee:  57  cansee:  49
+portal: 274  mightsee:  57  cansee:  53
+portal: 280  mightsee:  57  cansee:  53
+portal: 286  mightsee:  57  cansee:  53
+portal: 294  mightsee:  57  cansee:  57
+portal: 300  mightsee:  57  cansee:  53
+portal: 299  mightsee:  58  cansee:  45
+portal: 302  mightsee:  57  cansee:  57
+portal: 193  mightsee:  59  cansee:  51
+portal: 666  mightsee:  59  cansee:  53
+portal: 209  mightsee:  59  cansee:  51
+portal: 161  mightsee:  60  cansee:  49
+portal: 263  mightsee:  60  cansee:  49
+portal:  77  mightsee:  60  cansee:  46
+portal:  83  mightsee:  60  cansee:  46
+portal: 269  mightsee:  60  cansee:  51
+portal: 265  mightsee:  60  cansee:  46
+portal:  10  mightsee:  62  cansee:  39
+portal: 173  mightsee:  63  cansee:  34
+portal: 407  mightsee:  61  cansee:  59
+portal: 654  mightsee:  63  cansee:  59
+portal: 272  mightsee:  64  cansee:  50
+portal: 284  mightsee:  64  cansee:  50
+portal: 133  mightsee:  65  cansee:  48
+portal: 656  mightsee:  63  cansee:  59
+portal: 175  mightsee:  65  cansee:  43
+portal: 183  mightsee:  65  cansee:  45
+portal: 203  mightsee:  65  cansee:  46
+portal: 229  mightsee:  65  cansee:  46
+portal: 163  mightsee:  66  cansee:  30
+portal: 312  mightsee:  65  cansee:  65
+portal: 211  mightsee:  66  cansee:  55
+portal: 195  mightsee:  67  cansee:  58
+portal: 147  mightsee:  67  cansee:  55
+portal: 419  mightsee:  66  cansee:  64
+portal: 213  mightsee:  67  cansee:  56
+portal: 215  mightsee:  67  cansee:  59
+portal: 397  mightsee:  66  cansee:  55
+portal: 257  mightsee:  68  cansee:  57
+portal:  34  mightsee:  67  cansee:  67
+portal: 293  mightsee:  69  cansee:  49
+portal: 259  mightsee:  69  cansee:  44
+portal: 433  mightsee:  69  cansee:  54
+portal: 304  mightsee:  67  cansee:  67
+portal: 261  mightsee:  69  cansee:  58
+portal: 431  mightsee:  69  cansee:  54
+portal: 429  mightsee:  69  cansee:  54
+portal: 199  mightsee:  70  cansee:  38
+portal:  32  mightsee:  70  cansee:  70
+portal: 217  mightsee:  70  cansee:  39
+portal: 219  mightsee:  70  cansee:  39
+portal: 221  mightsee:  70  cansee:  38
+portal: 289  mightsee:  70  cansee:  39
+portal: 291  mightsee:  70  cansee:  42
+portal: 612  mightsee:  71  cansee:  27
+portal: 159  mightsee:  70  cansee:  50
+portal: 639  mightsee:  71  cansee:  38
+portal: 235  mightsee:  72  cansee:  52
+portal: 641  mightsee:  71  cansee:  38
+portal: 237  mightsee:  72  cansee:  52
+portal: 243  mightsee:  72  cansee:  24
+portal: 239  mightsee:  72  cansee:  52
+portal: 245  mightsee:  72  cansee:  24
+portal: 241  mightsee:  72  cansee:  52
+portal: 247  mightsee:  72  cansee:  24
+portal: 249  mightsee:  72  cansee:  24
+portal: 301  mightsee:  72  cansee:  11
+portal: 267  mightsee:  72  cansee:  47
+portal:   5  mightsee:  73  cansee:  32
+portal:   9  mightsee:  73  cansee:  32
+portal: 113  mightsee:  73  cansee:  35
+portal: 119  mightsee:  73  cansee:  35
+portal: 121  mightsee:  73  cansee:  35
+portal: 115  mightsee:  73  cansee:  35
+portal: 123  mightsee:  73  cansee:  35
+portal: 127  mightsee:  73  cansee:  35
+portal:  79  mightsee:  74  cansee:  15
+portal:  61  mightsee:  74  cansee:  15
+portal: 125  mightsee:  73  cansee:  35
+portal: 271  mightsee:  73  cansee:  48
+portal:  69  mightsee:  75  cansee:  15
+portal:  28  mightsee:  74  cansee:  68
+portal: 614  mightsee:  74  cansee:  45
+portal: 201  mightsee:  75  cansee:  11
+portal: 223  mightsee:  75  cansee:  10
+portal: 155  mightsee:  75  cansee:  49
+portal: 225  mightsee:  75  cansee:  10
+portal: 227  mightsee:  75  cansee:   9
+portal: 153  mightsee:  75  cansee:  50
+portal: 117  mightsee:  73  cansee:  42
+portal: 624  mightsee:  76  cansee:  30
+portal: 626  mightsee:  76  cansee:  30
+portal: 160  mightsee:  77  cansee:  42
+portal: 471  mightsee:  77  cansee:  36
+portal: 276  mightsee:  78  cansee:  60
+portal: 282  mightsee:  78  cansee:  60
+portal: 349  mightsee:  78  cansee:  48
+portal: 351  mightsee:  78  cansee:  48
+portal: 620  mightsee:  78  cansee:  47
+portal: 234  mightsee:  80  cansee:  30
+portal: 236  mightsee:  80  cansee:  30
+portal: 238  mightsee:  80  cansee:  30
+portal: 741  mightsee:  78  cansee:  44
+portal: 240  mightsee:  80  cansee:  30
+portal: 242  mightsee:  80  cansee:  49
+portal: 735  mightsee:  79  cansee:  45
+portal: 659  mightsee:  79  cansee:  49
+portal: 244  mightsee:  80  cansee:  48
+portal: 246  mightsee:  80  cansee:  48
+portal: 616  mightsee:  78  cansee:  47
+portal: 248  mightsee:  80  cansee:  48
+portal: 270  mightsee:  80  cansee:  47
+portal: 465  mightsee:  80  cansee:  50
+portal: 572  mightsee:  80  cansee:  34
+portal: 592  mightsee:  80  cansee:  34
+portal: 598  mightsee:  80  cansee:  34
+portal: 600  mightsee:  80  cansee:  34
+portal: 606  mightsee:  80  cansee:  34
+portal: 608  mightsee:  80  cansee:  34
+portal: 729  mightsee:  80  cansee:  50
+portal: 731  mightsee:  80  cansee:  50
+portal: 266  mightsee:  81  cansee:  44
+portal: 590  mightsee:  81  cansee:  35
+portal: 596  mightsee:  81  cansee:  35
+portal: 594  mightsee:  81  cansee:  35
+portal: 733  mightsee:  80  cansee:  50
+portal: 451  mightsee:  82  cansee:  48
+portal: 574  mightsee:  82  cansee:  52
+portal: 552  mightsee:  82  cansee:  38
+portal: 602  mightsee:  82  cansee:  52
+portal: 610  mightsee:  82  cansee:  52
+portal:  29  mightsee:  83  cansee:  23
+portal: 604  mightsee:  82  cansee:  52
+portal: 582  mightsee:  83  cansee:  53
+portal: 570  mightsee:  82  cansee:  35
+portal: 580  mightsee:  83  cansee:  53
+portal: 586  mightsee:  83  cansee:  53
+portal: 181  mightsee:  84  cansee:  22
+portal: 560  mightsee:  83  cansee:  51
+portal: 134  mightsee:  85  cansee:  23
+portal: 643  mightsee:  83  cansee:  39
+portal: 138  mightsee:  85  cansee:  23
+portal: 171  mightsee:  84  cansee:  44
+portal: 649  mightsee:  84  cansee:  50
+portal: 506  mightsee:  85  cansee:  22
+portal: 303  mightsee:  86  cansee:  21
+portal: 136  mightsee:  85  cansee:  46
+portal: 140  mightsee:  85  cansee:  46
+portal: 508  mightsee:  86  cansee:  25
+portal: 562  mightsee:  86  cansee:  40
+portal: 144  mightsee:  85  cansee:  41
+portal: 510  mightsee:  86  cansee:  25
+portal: 255  mightsee:  87  cansee:  62
+portal: 275  mightsee:  87  cansee:  47
+portal: 568  mightsee:  86  cansee:  40
+portal:  33  mightsee:  87  cansee:  49
+portal: 142  mightsee:  85  cansee:  50
+portal: 347  mightsee:  87  cansee:  48
+portal: 281  mightsee:  87  cansee:  61
+portal: 295  mightsee:  87  cansee:  47
+portal: 546  mightsee:  87  cansee:  39
+portal: 548  mightsee:  87  cansee:  39
+portal: 564  mightsee:  87  cansee:  40
+portal: 111  mightsee:  88  cansee:   8
+portal: 566  mightsee:  87  cansee:  40
+portal: 287  mightsee:  87  cansee:  61
+portal: 738  mightsee:  88  cansee:  51
+portal: 131  mightsee:  88  cansee:  33
+portal:   7  mightsee:  88  cansee:  37
+portal: 556  mightsee:  88  cansee:  56
+portal: 558  mightsee:  88  cansee:  56
+portal: 467  mightsee:  89  cansee:  50
+portal: 490  mightsee:  89  cansee:   7
+portal: 492  mightsee:  89  cansee:   7
+portal: 494  mightsee:  89  cansee:   7
+portal: 496  mightsee:  89  cansee:   7
+portal:   1  mightsee:  89  cansee:  38
+portal: 736  mightsee:  89  cansee:  51
+portal:  35  mightsee:  89  cansee:  51
+portal: 273  mightsee:  90  cansee:  53
+portal: 285  mightsee:  90  cansee:  53
+portal: 653  mightsee:  90  cansee:  40
+portal: 498  mightsee:  90  cansee:  40
+portal: 500  mightsee:  90  cansee:  41
+portal: 502  mightsee:  90  cansee:  41
+portal: 504  mightsee:  90  cansee:  41
+portal: 679  mightsee:  91  cansee:  49
+portal: 162  mightsee:  92  cansee:  32
+portal: 210  mightsee:  92  cansee:  34
+portal: 194  mightsee:  92  cansee:  43
+portal: 146  mightsee:  92  cansee:  43
+portal: 212  mightsee:  92  cansee:  43
+portal: 473  mightsee:  92  cansee:  49
+portal: 214  mightsee:  92  cansee:  44
+portal: 477  mightsee:  92  cansee:  49
+portal: 727  mightsee:  92  cansee:  50
+portal: 329  mightsee:  93  cansee:  29
+portal: 725  mightsee:  92  cansee:  50
+portal: 522  mightsee:  91  cansee:  45
+portal: 532  mightsee:  90  cansee:  45
+portal: 457  mightsee:  94  cansee:  51
+portal: 305  mightsee:  90  cansee:  64
+portal: 256  mightsee:  95  cansee:  37
+portal: 258  mightsee:  95  cansee:  56
+portal: 260  mightsee:  95  cansee:  56
+portal: 479  mightsee:  95  cansee:  51
+portal: 483  mightsee:  95  cansee:  51
+portal: 664  mightsee:  95  cansee:  61
+portal: 554  mightsee:  94  cansee:  43
+portal: 439  mightsee:  96  cansee:  52
+portal: 459  mightsee:  96  cansee:  52
+portal: 485  mightsee:  96  cansee:  48
+portal: 645  mightsee:  96  cansee:  50
+portal: 437  mightsee:  97  cansee:  59
+portal: 177  mightsee: 103  cansee:  25
+portal: 179  mightsee: 103  cansee:  25
+portal: 185  mightsee: 103  cansee:  25
+portal: 187  mightsee: 103  cansee:  43
+portal: 613  mightsee: 103  cansee:  40
+portal: 313  mightsee: 103  cansee:  78
+portal: 415  mightsee: 105  cansee:  69
+portal: 169  mightsee: 106  cansee:  58
+portal: 277  mightsee: 105  cansee:  74
+portal: 283  mightsee: 105  cansee:  74
+portal: 489  mightsee: 106  cansee:  20
+portal: 413  mightsee: 106  cansee:  65
+portal: 585  mightsee: 106  cansee:  40
+portal: 619  mightsee: 106  cansee:  44
+portal: 534  mightsee: 107  cansee:  54
+portal: 615  mightsee: 106  cansee:  62
+portal: 538  mightsee: 107  cansee:  54
+portal:  90  mightsee: 107  cansee:  40
+portal: 551  mightsee: 106  cansee:  47
+portal:  86  mightsee: 107  cansee:  48
+portal: 157  mightsee: 108  cansee:  57
+portal: 165  mightsee: 108  cansee:  55
+portal: 579  mightsee: 107  cansee:  42
+portal: 167  mightsee: 108  cansee:  56
+portal: 190  mightsee: 108  cansee:  23
+portal:  92  mightsee: 107  cansee:  48
+portal: 206  mightsee: 108  cansee:  23
+portal: 589  mightsee: 108  cansee:  42
+portal: 623  mightsee: 108  cansee:  46
+portal: 149  mightsee: 109  cansee:  62
+portal: 151  mightsee: 109  cansee:  63
+portal: 525  mightsee: 109  cansee:  58
+portal: 192  mightsee: 111  cansee:  58
+portal: 208  mightsee: 111  cansee:  59
+portal: 515  mightsee: 111  cansee:  16
+portal: 517  mightsee: 111  cansee:  15
+portal: 527  mightsee: 111  cansee:  14
+portal: 529  mightsee: 111  cansee:  16
+portal: 531  mightsee: 111  cansee:  15
+portal: 635  mightsee: 112  cansee:   4
+portal: 631  mightsee: 113  cansee:  18
+portal: 435  mightsee: 112  cansee:  57
+portal: 205  mightsee: 114  cansee:  32
+portal: 577  mightsee: 113  cansee:  69
+portal: 540  mightsee: 113  cansee:  51
+portal: 513  mightsee: 115  cansee:  14
+portal: 518  mightsee: 115  cansee:  60
+portal: 544  mightsee: 113  cansee:  60
+portal: 331  mightsee: 114  cansee:  89
+portal: 520  mightsee: 116  cansee:  63
+portal: 264  mightsee: 117  cansee:  53
+portal: 377  mightsee: 118  cansee:  64
+portal: 486  mightsee: 118  cansee:  32
+portal: 536  mightsee: 117  cansee:  59
+portal: 379  mightsee: 118  cansee:  70
+portal: 189  mightsee: 119  cansee:  75
+portal: 204  mightsee: 119  cansee:  34
+portal: 197  mightsee: 119  cansee:  75
+portal: 375  mightsee: 119  cansee:  59
+portal: 279  mightsee: 119  cansee:  80
+portal: 383  mightsee: 119  cansee:  75
+portal: 542  mightsee: 119  cansee:  53
+portal:  42  mightsee: 120  cansee:  39
+portal:  40  mightsee: 120  cansee:  41
+portal:  84  mightsee: 120  cansee:  45
+portal:  44  mightsee: 120  cansee:  39
+portal:  46  mightsee: 120  cansee:  40
+portal: 385  mightsee: 120  cansee:  80
+portal: 389  mightsee: 120  cansee:  66
+portal: 381  mightsee: 120  cansee:  75
+portal:  88  mightsee: 120  cansee:  38
+portal:  50  mightsee: 122  cansee:  41
+portal:  48  mightsee: 122  cansee:  42
+portal: 387  mightsee: 120  cansee:  74
+portal:  52  mightsee: 122  cansee:  41
+portal:  80  mightsee: 122  cansee:  47
+portal: 353  mightsee: 122  cansee:  47
+portal: 391  mightseeportal:  54  : 120mightsee:   c122  canseae:  43nse
+e:  67
+portal: 469  mightsee: 125  cansee:  60
+portal: 188  mightsee: 124  cansee:  82
+portal: 196  mightsee: 124  cansee:  82
+portal: 230  mightsee: 127  cansee:  88
+portal:  74  mightsee: 123  cansee:  48
+portal: 232  mightsee: 127  cansee:  91
+portal: 250  mightsee: 127  cansee:  81
+portal: 338  mightsee: 127  cansee:  67
+portal: 342  mightsee: 127  cansee:  63
+portal: 252  mightsee: 127  cansee:  80
+portal: 344  mightsee: 127  cansee:  63
+portal:  22  mightsee: 130  cansee:  65
+portal: 128  mightsee: 128  cansee:  72
+portal:  38  mightsee: 126  cansee:  55
+portal:  94  mightsee: 130  cansee:  64
+portal: 176  mightsee: 130  cansee:  39
+portal:  58  mightsee: 127  cansee:  73
+portal: 178  mightsee: 130  cansee:  37
+portal: 184  mightsee: 130  cansee:  39
+portal:  56  mightsee: 130  cansee:  73
+portal:  96  mightsee: 130  cansee:  73
+portal: 314  mightsee: 130  cansee:  64
+portal: 186  mightsee: 130  cansee:  61
+portal: 316  mightsee: 130  cansee:  64
+portal: 318  mightsee: 130  cansee:  64
+portal: 320  mightsee: 130  cansee:  64
+portal: 340  mightsee: 130  cansee:  65
+portal: 446  mightsee: 130  cansee:  73
+portal: 100  mightsee: 131  cansee:  76
+portal:  98  mightsee: 131  cansee:  75
+portal: 102  mightsee: 131  cansee:  70
+portal: 104  mightsee: 131  cansee:  75
+portal: 106  mightsee: 131  cansee:  46
+portal: 332  mightsee: 131  cansee:  66
+portal: 448  mightsee: 132  cansee:  76
+portal: 152  mightsee: 133  cansee:  74
+portal: 108  mightsee: 131  cansee:  72
+portal: 168  mightsee: 132  cansee:  77
+portal: 154  mightsee: 133  cansee:  73
+portal: 335  mightsee: 133  cansee:  68
+portal: 357  mightsee: 132  cansee:  93
+portal: 361  mightsee: 132  cansee:  93
+portal: 337  mightsee: 133  cansee:  68
+portal:  16  mightsee: 134  cansee:  58
+portal: 164  mightsee: 134  cansee:  78
+portal: 156  mightsee: 134  cansee:  79
+portal: 166  mightsee: 134  cansee:  78
+portal: 359  mightsee: 132  cansee:  92
+portal: 394  mightsee: 134  cansee:  62
+portal: 355  mightsee: 133  cansee:  98
+portal: 416  mightsee: 134  cansee:  83
+portal: 398  mightsee: 134  cansee:  69
+portal: 148  mightsee: 135  cansee:  90
+portal: 392  mightsee: 134  cansee:  70
+portal: 150  mightsee: 135  cansee:  90
+portal: 411  mightsee: 135  cansee:  74
+portal: 474  mightsee: 135  cansee:  70
+portal: 480  mightsee: 135  cansee:  66
+portal: 370  mightsee: 136  cansee:  72
+portal: 366  mightsee: 136  cansee:  71
+portal: 402  mightsee: 136  cansee:  75
+portal: 404  mightsee: 136  cansee:  74
+portal: 400  mightsee: 136  cansee:  75
+portal: 372  mightsee: 136  cansee:  97
+portal: 444  mightsee: 137  cansee:  81
+portal: 409  mightsee: 136  cansee:  74
+portal:  18  mightsee: 139  cansee:  29
+portal: 452  mightsee: 139  cansee:  70
+portal: 454  mightsee: 139  cansee:  70
+portal: 460  mightsee: 139  cansee:  69
+portal: 462  mightsee: 139  cansee:  70
+portal:  24  mightsee: 140  cansee:  66
+portal: 440  mightsee: 144  cansee:  75
+portal:  26  mightsee: 140  cansee:  66
+portal: 421  mightsee: 146  cansee:  62
+portal: 442  mightsee: 144  cansee:  75
+portal: 368  mightsee: 141  cansee:  77
+portal: 363  mightsee: 142  cansee: 102
+portal:  30  mightsee: 140  cansee:  96
+portal: 423  mightsee: 146  cansee:  62
+portal: 364  mightsee: 141  cansee:por  93
+tal: 425  mightsee: 146  cansee:  63
+portal: 427  mightsee: 146  cansee:  64
+portal:  12  mightsee: 149  cansee:  44
+portal:  62  mightsee: 148  cansee:  52
+portal:  36  mightsee: 140  cansee: 101
+portal:  20  mightsee: 140  cansee:  56
+portal:  14  mightsee: 149  cansee:  58
+portal:  64  mightsee: 149  cansee:  66
+portal:  70  mightsee: 153  cansee:  60
+portal:  66  mightsee: 149  cansee:  66
+portal:   2  mightsee: 151  cansee:  62
+portal:  72  mightsee: 154  cansee:  70
+ (0.59 seconds)
+leaf    0 :   67 visible
+leaf    1 :   69 visible
+leaf    2 :   30 visible
+leaf    3 :   66 visible
+leaf    4 :   82 visible
+leaf    5 :  114 visible
+leaf    6 :  118 visible
+leaf    7 :   70 visible
+leaf    8 :   50 visible
+leaf    9 :   49 visible
+leaf   10 :   49 visible
+leaf   11 :   51 visible
+leaf   12 :   90 visible
+leaf   13 :   73 visible
+leaf   14 :   73 visible
+leaf   15 :   73 visible
+leaf   16 :   62 visible
+leaf   17 :   64 visible
+leaf   18 :   59 visible
+leaf   19 :   50 visible
+leaf   20 :   59 visible
+leaf   21 :   94 visible
+leaf   22 :   31 visible
+leaf   23 :   76 visible
+leaf   24 :   78 visible
+leaf   25 :   98 visible
+leaf   26 :   87 visible
+leaf   27 :   86 visible
+leaf   28 :   88 visible
+leaf   29 :   49 visible
+leaf   30 :   72 visible
+leaf   31 :  101 visible
+leaf   32 :  101 visible
+leaf   33 :   73 visible
+leaf   34 :   49 visible
+leaf   35 :  102 visible
+leaf   36 :  102 visible
+leaf   37 :   73 visible
+leaf   38 :   74 visible
+leaf   39 :   74 visible
+leaf   40 :   49 visible
+leaf   41 :  111 visible
+leaf   42 :  102 visible
+leaf   43 :  101 visible
+leaf   44 :  101 visible
+leaf   45 :  101 visible
+leaf   46 :  110 visible
+leaf   47 :  112 visible
+leaf   48 :  108 visible
+leaf   49 :   95 visible
+leaf   50 :   89 visible
+leaf   51 :   95 visible
+leaf   52 :  114 visible
+leaf   53 :  114 visible
+leaf   54 :  113 visible
+leaf   55 :  103 visible
+leaf   56 :   49 visible
+leaf   57 :   56 visible
+leaf   58 :   46 visible
+leaf   59 :   77 visible
+leaf   60 :  132 visible
+leaf   61 :  132 visible
+leaf   62 :   65 visible
+leaf   63 :   65 visible
+leaf   64 :   65 visible
+leaf   65 :   65 visible
+leaf   66 :  132 visible
+leaf   67 :   67 visible
+leaf   68 :   75 visible
+leaf   69 :   71 visible
+leaf   70 :   71 visible
+leaf   71 :  132 visible
+leaf   72 :  111 visible
+leaf   73 :  112 visible
+leaf   74 :   78 visible
+leaf   75 :  113 visible
+leaf   76 :  118 visible
+leaf   77 :   81 visible
+leaf   78 :   84 visible
+leaf   79 :   90 visible
+leaf   80 :   96 visible
+leaf   81 :   96 visible
+leaf   82 :   92 visible
+leaf   83 :   86 visible
+leaf   84 :   65 visible
+leaf   85 :   64 visible
+leaf   86 :   63 visible
+leaf   87 :   63 visible
+leaf   88 :   86 visible
+leaf   89 :   75 visible
+leaf   90 :   48 visible
+leaf   91 :   63 visible
+leaf   92 :   60 visible
+leaf   93 :   83 visible
+leaf   94 :   83 visible
+leaf   95 :   77 visible
+leaf   96 :   77 visible
+leaf   97 :   83 visible
+leaf   98 :   61 visible
+leaf   99 :   81 visible
+leaf  100 :   82 visible
+leaf  101 :   77 visible
+leaf  102 :   77 visible
+leaf  103 :   76 visible
+leaf  104 :   33 visible
+leaf  105 :   38 visible
+leaf  106 :   54 visible
+leaf  107 :   55 visible
+leaf  108 :   55 visible
+leaf  109 :   55 visible
+leaf  110 :   40 visible
+leaf  111 :   67 visible
+leaf  112 :   66 visible
+leaf  113 :   64 visible
+leaf  114 :   62 visible
+leaf  115 :   63 visible
+leaf  116 :   63 visible
+leaf  117 :   61 visible
+leaf  118 :   70 visible
+leaf  119 :   53 visible
+leaf  120 :   73 visible
+leaf  121 :   73 visible
+leaf  122 :   44 visible
+leaf  123 :   45 visible
+leaf  124 :   73 visible
+leaf  125 :   73 visible
+leaf  126 :   73 visible
+leaf  127 :   72 visible
+leaf  128 :   48 visible
+leaf  129 :   49 visible
+leaf  130 :   71 visible
+leaf  131 :   19 visible
+leaf  132 :   19 visible
+leaf  133 :    5 visible
+leaf  134 :    5 visible
+leaf  135 :   21 visible
+leaf  136 :   76 visible
+leaf  137 :   41 visible
+leaf  138 :   64 visible
+leaf  139 :   72 visible
+leaf  140 :   64 visible
+leaf  141 :   44 visible
+leaf  142 :   44 visible
+leaf  143 :   44 visible
+leaf  144 :   44 visible
+leaf  145 :   72 visible
+leaf  146 :   53 visible
+leaf  147 :   53 visible
+leaf  148 :   49 visible
+leaf  149 :   49 visible
+leaf  150 :   49 visible
+leaf  151 :   49 visible
+leaf  152 :   49 visible
+leaf  153 :   53 visible
+leaf  154 :   61 visible
+leaf  155 :   59 visible
+leaf  156 :   58 visible
+leaf  157 :   57 visible
+leaf  158 :   51 visible
+leaf  159 :   58 visible
+average leafs visible: 71
+g_visdatasize:8352  compressed from 3200
+
+Object names  Objects/Maxobjs  Memory / Maxmem  Fullness
+------------  ---------------  ---------------  --------
+models             34/512         2176/32768    ( 6.6%)
+planes           2505/32768      50100/655360   ( 7.6%)
+vertexes         6065/65535      72780/786420   ( 9.3%)
+nodes            2457/32767      58968/786408   ( 7.5%)
+texinfos         1416/32767      56640/1310680  ( 4.3%)
+faces            4061/65535      81220/1310700  ( 6.2%)
+* worldfaces     2397/32768          0/0        ( 7.3%)
+clipnodes        3220/32767      25760/262136   ( 9.8%)
+leaves           1549/32760      43372/917280   ( 4.7%)
+* worldleaves     767/8192           0/0        ( 9.4%)
+marksurfaces     5328/65535      10656/131070   ( 8.1%)
+surfedges       19426/512000     77704/2048000  ( 3.8%)
+edges           10211/256000     40844/1024000  ( 4.0%)
+texdata          [variable]       7000/33554432 ( 0.0%)
+lightdata        [variable]          0/50331648 ( 0.0%)
+visdata          [variable]       8352/8388608  ( 0.1%)
+entdata          [variable]      18952/2097152  ( 0.9%)
+* AllocBlock        5/64             0/0        ( 7.8%)
+159 textures referenced
+=== Total BSP file data space used: 554524 bytes ===
+Wad files required to run the map: "halflife.wad;waifus.wad;"
+1.18 seconds elapsed
+
+-----   END   hlvis -----
+
+
+
+hlrad v3.4 VL34 64-bit (Aug 17 2015)
+Zoner's Half-Life Compilation Tools -- Custom Build
+Based on code modifications by Sean 'Zoner' Cavanaugh
+Based on Valve's version, modified with permission.
+Submit detailed bug reports to (vluzacn@163.com)
+-----  BEGIN  hlrad -----
+Command line: "D:\Program Files\Valve\Vluzacn's ZHLT v34\tools\hlrad_x64.exe" -high -extra -chart -estimate -verbose -dscale 1 -blur 1.0 -compress 0 -rgbcompress 0 -notexscale -texlightgap 15.0 D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b 
+Arguments: -high -extra -chart -estimate -verbose -dscale 1 -blur 1.0 -compress 0 -rgbcompress 0 -notexscale -texlightgap 15.0 D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b 
+
+-= Current hlrad Settings =-
+Name                | Setting             | Default
+--------------------|---------------------|-------------------------
+threads              [                 8 ] [            Varies ]
+verbose              [                on ] [               off ]
+log                  [                on ] [                on ]
+developer            [                 0 ] [                 0 ]
+chart                [                on ] [               off ]
+estimate             [                on ] [               off ]
+max texture memory   [          33554432 ] [          33554432 ]
+max lighting memory  [          50331648 ] [          50331648 ]
+priority             [              High ] [            Normal ]
+
+fast rad             [               off ] [               off ]
+vismatrix algorithm  [            Sparse ] [            Sparse ]
+oversampling (-extra)[                on ] [               off ]
+bounces              [                 8 ] [                 8 ]
+ambient light        [ 0.000 0.000 0.000 ] [ 0.000 0.000 0.000 ]
+light limit threshold[           188.000 ] [           188.000 ]
+circus mode          [               off ] [               off ]
+
+smoothing threshold  [            50.000 ] [            50.000 ]
+smoothing threshold 2[         no change ] [         no change ]
+direct threshold     [            10.000 ] [            10.000 ]
+direct light scale   [             1.000 ] [             1.000 ]
+coring threshold     [             0.010 ] [             0.010 ]
+patch interpolation  [                on ] [                on ]
+
+texscale             [               off ] [                on ]
+patch subdividing    [                on ] [                on ]
+chop value           [            64.000 ] [            64.000 ]
+texchop value        [            32.000 ] [            32.000 ]
+
+global fade          [             1.000 ] [             1.000 ]
+global texlight gap  [            15.000 ] [             0.000 ]
+global light scale   [ 2.000 2.000 2.000 ] [ 2.000 2.000 2.000 ]
+global gamma         [ 0.550 0.550 0.550 ] [ 0.550 0.550 0.550 ]
+global light scale   [             2.000 ] [             2.000 ]
+global sky diffusion [             1.000 ] [             1.000 ]
+
+spread angles        [                on ] [                on ]
+opaque entities      [                on ] [                on ]
+sky lighting fix     [                on ] [                on ]
+incremental          [               off ] [               off ]
+dump                 [               off ] [               off ]
+
+colour jitter        [       0.0 0.0 0.0 ] [       0.0 0.0 0.0 ]
+monochromatic jitter [       0.0 0.0 0.0 ] [       0.0 0.0 0.0 ]
+
+custom shadows with bounce light
+                     [               off ] [               off ]
+rgb transfers        [               off ] [               off ]
+minimum final light  [                 0 ] [                 0 ]
+size of transfer     [         0 (32bit) ] [         1 (16bit) ]
+size of rgbtransfer  [         0 (96bit) ] [         2 (32bit) ]
+soft sky             [                on ] [                on ]
+translucent depth    [             2.000 ] [             2.000 ]
+block opaque         [                on ] [                on ]
+ignore textures      [               off ] [               off ]
+reflectivity gamma   [             1.760 ] [             1.760 ]
+reflectivity scale   [             0.700 ] [             0.700 ]
+blur size            [             1.000 ] [             1.500 ]
+no emitter range     [               off ] [               off ]
+wall bleeding fix    [                on ] [                on ]
+
+
+Load Textures:
+Using Wadfile: D:\SteamLibrary\steamapps\common\Half-Life\stalklab\maps\stalklab1b.wa_
+159 textures referenced
+Reading texlights from 'D:\Program Files\Valve\Vluzacn's ZHLT v34\tools\lights.rad'
+Reading texlights from info_texlights map entity
+10 opaque models
+536 opaque faces
+4061 faces
+Create Patches : 6174 base patches
+37391 square feet [5384446.00 square inches]
+63 direct lights and 0 fast direct lights
+2 light styles
+
+FindFacePositions:
+ (0.23 seconds)
+BuildFacelights:
+ (1.93 seconds)
+BuildVisLeafs:
+ (0.60 seconds)
+visibility matrix   :   1.1 megs
+MakeScales:
+ (0.60 seconds)
+Transfer Lists :     1835428 :     1.84M transfers
+       Indices :     2135816 :     2.04M bytes
+          Data :     7360018 :     7.02M bytes
+Bounce 1 GatherLight:
+ (0.20 seconds)
+Bounce 2 GatherLight:
+ (0.21 seconds)
+Bounce 3 GatherLight:
+ (0.21 seconds)
+Bounce 4 GatherLight:
+ (0.21 seconds)
+Bounce 5 GatherLight:
+ (0.21 seconds)
+Bounce 6 GatherLight:
+ (0.21 seconds)
+Bounce 7 GatherLight:
+ (0.21 seconds)
+Bounce 8 GatherLight:
+ (0.21 seconds)
+CreateTriangulations:
+ (0.14 seconds)
+AddPatchLights:
+ (0.26 seconds)
+FinalLightFace:
+ (0.13 seconds)
+
+Embed Lightmap : added 25 texinfos and textures (199820 bytes)
+
+Object names  Objects/Maxobjs  Memory / Maxmem  Fullness
+------------  ---------------  ---------------  --------
+models             34/512         2176/32768    ( 6.6%)
+planes           2505/32768      50100/655360   ( 7.6%)
+vertexes         6065/65535      72780/786420   ( 9.3%)
+nodes            2457/32767      58968/786408   ( 7.5%)
+texinfos         1441/32767      57640/1310680  ( 4.4%)
+faces            4061/65535      81220/1310700  ( 6.2%)
+* worldfaces     2397/32768          0/0        ( 7.3%)
+clipnodes        3220/32767      25760/262136   ( 9.8%)
+leaves           1549/32760      43372/917280   ( 4.7%)
+* worldleaves     767/8192           0/0        ( 9.4%)
+marksurfaces     5328/65535      10656/131070   ( 8.1%)
+surfedges       19426/512000     77704/2048000  ( 3.8%)
+edges           10211/256000     40844/1024000  ( 4.0%)
+texdata          [variable]     206920/33554432 ( 0.6%)
+lightdata        [variable]     179097/50331648 ( 0.4%)
+visdata          [variable]       8352/8388608  ( 0.1%)
+entdata          [variable]      18952/2097152  ( 0.9%)
+* AllocBlock        5/64             0/0        ( 7.8%)
+184 textures referenced
+=== Total BSP file data space used: 934541 bytes ===
+Wad files required to run the map: "halflife.wad;waifus.wad;"
+5.87 seconds elapsed
+
+-----   END   hlrad -----
+
+
+
